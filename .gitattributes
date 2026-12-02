@@ -3,6 +3,7 @@
 *.stl binary
 *.3mf binary
 *.pdf binary
+*.html -text
 *.py -text
 *.yaml -text
 *.json -text
