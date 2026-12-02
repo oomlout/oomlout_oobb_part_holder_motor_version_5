@@ -1,0 +1,456 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "holder": {
+      "key": "holder",
+      "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/holder",
+      "name": "Motor plate",
+      "quantity": 1
+    },
+    "housing": {
+      "key": "housing",
+      "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/bearing_housing",
+      "name": "Lower bearing shell",
+      "quantity": 1
+    },
+    "cap": {
+      "key": "cap",
+      "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/bearing_cap",
+      "name": "Upper bearing shell",
+      "quantity": 1
+    },
+    "disc": {
+      "key": "disc",
+      "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/coupler_nut_lid",
+      "name": "Coupler nut disc",
+      "quantity": 1
+    },
+    "output": {
+      "key": "output",
+      "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/output",
+      "name": "Output base and journal",
+      "quantity": 1
+    },
+    "output_lid": {
+      "key": "output_lid",
+      "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/output_lid",
+      "name": "Output lid",
+      "quantity": 1
+    },
+    "motor": {
+      "key": "motor",
+      "id": "nema17_soyo_reference",
+      "name": "NEMA17 motor",
+      "quantity": 1,
+      "identity_source": "https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf"
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+      "name": "6810 bearing",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+      "md5": "cb4eb99a384ce4439e763e05c6830f0a",
+      "md5_6_alpha": "7xku1",
+      "short_url": "https://oom.lt/a/7xku1"
+    },
+    "coupler": {
+      "key": "coupler",
+      "id": "mechanical_coupler_flange_name_5_mm_bore",
+      "name": "5 mm flange coupler",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_mechanical_version_5/tree/main/parts/mechanical_coupler_flange_name_5_mm_bore",
+      "md5": "0a4303abe8b1cbfe484a1eaddd555024",
+      "md5_6_alpha": "eewz",
+      "short_url": "https://oom.lt/a/eewz"
+    },
+    "nut_m3": {
+      "key": "nut_m3",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 36,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b"
+    },
+    "nut_m6": {
+      "key": "nut_m6",
+      "id": "hardware_nut_m6",
+      "name": "M6 nut",
+      "quantity": 32,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+      "md5": "0c5aa07f0758332d210758db9c5a2270",
+      "md5_6_alpha": "hcps",
+      "short_url": "https://oom.lt/a/hcps"
+    },
+    "motor_screw": {
+      "key": "motor_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+      "name": "M3 \u00d7 6 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+      "md5": "9b2fdc9a5f4148186f0d8cb93c4e7fa5",
+      "md5_6_alpha": "61zh8",
+      "short_url": "https://oom.lt/a/61zh8"
+    },
+    "stack_screw": {
+      "key": "stack_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "name": "M3 \u00d7 10 countersunk",
+      "quantity": 20,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "md5": "ff9e24a040b52a97221b37f042e67107",
+      "md5_6_alpha": "9z21w",
+      "short_url": "https://oom.lt/a/9z21w"
+    },
+    "lid_screw": {
+      "key": "lid_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "name": "M3 \u00d7 12 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "md5": "2c6fb230ab08b4e2319686abe673d7e1",
+      "md5_6_alpha": "1qf1u",
+      "short_url": "https://oom.lt/a/1qf1u"
+    },
+    "flange_screw": {
+      "key": "flange_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_15_mm_length",
+      "name": "M3 \u00d7 15 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_15_mm_length"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/3dpr.stl": "70c8cf6bab3c7d08d6ef4fe749d3ddcec9fe24113c90a3aa98f69aa16f2295f0",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/working.yaml": "d1523584d9739ca97c2cf60896e6cdcf3a3d44bd5b6bb04ed452dd8080d15540",
+    "working_nema17_6810_book.py": "2b6912e57860679ceb94f9b4ffff510524c86b9c84ff1ef2511d08716f78b7c7",
+    "working_scad.py": "0185d6ce5955254f48794e8bf67726d6f12c7404942ebb94e0f2422371413626",
+    "NEMA17.md": "fbe51eb7c8fddc06220a851420685f295312bed1c36f9386a513bf2a26313f5c",
+    "source_file/nema17_6810_oomp_checks.json": "ff6c877969c723b469adfb3f5186c9efe383506c197e980f258f9ce9d192f746",
+    "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/holder.stl": "0f3cf3e7564844481b547e1172a811f81baa0d04d1dbe32c70cf2e805b5d4167",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/bearing_housing.stl": "5367dc14c3b0519d6072b87fcf5d7efe63b5cc6308f6966feed6d6501386fc12",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/bearing_cap.stl": "3d840bb627f3e626e151066829b49ebc27bc922ffbec8714d582436f9832f187",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/coupler_nut_lid.stl": "7de6bf5050f21d9432c036aaf6830ffdabd57543f57be15b7c4634ddc40d4ab2",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/output.stl": "0c1691e4b4b79b0c16e65963230483dedcd9087c5610a454b0c72546ef9de2fb",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/output_lid.stl": "8b7f23bf6c6c9049258d7d9b7262f79a5022074c746778b3ddaa814dab9db3ce",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/reference_motor.stl": "ecfa7d87cc45da55900b5c223de291bd49f821f56c65c9964984c2804cbe960f",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/reference_bearing.stl": "29dade22e38a5893fb035866fc6b26b607ef77bcb7567d2095ea40507b75f28e",
+    "parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/reference_coupler.stl": "cd87b7f5ef7f73468e7e88e686ab0ad1f19068666607e0c9525103b63d041f6d",
+    "working_tt_book.py": "a361f6fd77192e5c136583b129893ca508f03d38cbabbd3611e2161764d7ca5f",
+    "working_3mf.py": "7c927d16c7cf3efdc69847bdebc2112db180ea3ae5334bac9d1656f166cccd91",
+    "scad_help.py": "282228112c24f12903aa187602bb3f65ecc11d48b098591b7a321b3b1fbc9a4a",
+    "components/motor_book/render.py": "a56a374b252c98b93675b31b6418e4afde90ed63e19ba023063bae50df8c2a5b",
+    "components/motor_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/motor_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/motor_book/assembly_book_sheets.py": "1d4687c3899842b119238d649d927248349a3d36cd2153a51dea3b3b52d603d8",
+    "components/motor_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/motor_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/motor_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
+    "components/motor_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "holder",
+    "housing",
+    "cap",
+    "disc",
+    "output",
+    "output_lid"
+  ],
+  "configuration_title": "NEMA17 6810 bearing holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Fasten the motor plate",
+      "action": "Attach the plate to the NEMA17 motor with four M3 \u00d7 6 countersunk screws.",
+      "loose_parts": {
+        "holder": 1,
+        "motor": 1,
+        "motor_screw": 4
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Prepare the lower shell",
+      "action": "Load the twenty M3 joining nuts and twenty-four perimeter M6 nuts; fasten the lower shell with eight M3 \u00d7 10 screws from below.",
+      "loose_parts": {
+        "housing": 1,
+        "nut_m3": 20,
+        "nut_m6": 24,
+        "stack_screw": 8
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Prepare the flange coupler",
+      "action": "Load four M3 nuts in the disc and press the disc onto the coupler barrel.",
+      "loose_parts": {
+        "coupler": 1,
+        "disc": 1,
+        "nut_m3": 4
+      }
+    },
+    {
+      "key": "step_04",
+      "title": "Assemble the output",
+      "action": "Load eight M3 and eight M6 output nuts. Fit the lid using four M3 \u00d7 12 screws and four loose nuts underneath.",
+      "loose_parts": {
+        "output": 1,
+        "output_lid": 1,
+        "nut_m3": 12,
+        "nut_m6": 8,
+        "lid_screw": 4
+      }
+    },
+    {
+      "key": "step_05",
+      "title": "Fasten the flange",
+      "action": "Attach the flange to the output using four M3 \u00d7 15 countersunk screws into the disc nuts.",
+      "loose_parts": {
+        "flange_screw": 4
+      }
+    },
+    {
+      "key": "step_06",
+      "title": "Fit the bearing and shell",
+      "action": "Seat the 6810 bearing, slide the journal into it and place the upper shell loosely.",
+      "loose_parts": {
+        "bearing": 1,
+        "cap": 1
+      }
+    },
+    {
+      "key": "step_07",
+      "title": "Close the bearing housing",
+      "action": "Lift the shell for access, tighten the coupler grub screw, lower the shell and fit the twelve upper M3 \u00d7 10 screws.",
+      "loose_parts": {
+        "stack_screw": 12
+      }
+    }
+  ],
+  "physical_item_count": 109,
+  "source_sha256": "70c8cf6bab3c7d08d6ef4fe749d3ddcec9fe24113c90a3aa98f69aa16f2295f0",
+  "book": {
+    "cover_title": "NEMA17 6810 bearing holder",
+    "cover_subtitle": "7 \u00d7 7 OOBB / 6810 bearing",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_motor_version_5",
+    "project_name": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810",
+    "details_title": "Print and assembly",
+    "details": [
+      "Print all six pieces across both supplied plates.",
+      "The 6810 bearing is 50 \u00d7 65 \u00d7 7 mm; the flange coupler has a 5 mm bore.",
+      "The shell uses eight underside and twelve upper M3 \u00d7 10 joining screws.",
+      "Physical fit, strength and load capacity are untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Motor and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "holder",
+        "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/holder",
+        "name": "Motor plate",
+        "quantity": 1
+      },
+      {
+        "key": "housing",
+        "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/bearing_housing",
+        "name": "Lower bearing shell",
+        "quantity": 1
+      },
+      {
+        "key": "cap",
+        "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/bearing_cap",
+        "name": "Upper bearing shell",
+        "quantity": 1
+      },
+      {
+        "key": "disc",
+        "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/coupler_nut_lid",
+        "name": "Coupler nut disc",
+        "quantity": 1
+      },
+      {
+        "key": "output",
+        "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/output",
+        "name": "Output base and journal",
+        "quantity": 1
+      },
+      {
+        "key": "output_lid",
+        "id": "oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/output_lid",
+        "name": "Output lid",
+        "quantity": 1
+      }
+    ],
+    "hardware": [
+      {
+        "key": "motor",
+        "id": "nema17_soyo_reference",
+        "name": "NEMA17 motor",
+        "quantity": 1,
+        "identity_source": "https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf"
+      },
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+        "name": "6810 bearing",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+        "md5": "cb4eb99a384ce4439e763e05c6830f0a",
+        "md5_6_alpha": "7xku1",
+        "short_url": "https://oom.lt/a/7xku1"
+      },
+      {
+        "key": "coupler",
+        "id": "mechanical_coupler_flange_name_5_mm_bore",
+        "name": "5 mm flange coupler",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_mechanical_version_5/tree/main/parts/mechanical_coupler_flange_name_5_mm_bore",
+        "md5": "0a4303abe8b1cbfe484a1eaddd555024",
+        "md5_6_alpha": "eewz",
+        "short_url": "https://oom.lt/a/eewz"
+      },
+      {
+        "key": "nut_m3",
+        "id": "hardware_nut_m3",
+        "name": "M3 nut",
+        "quantity": 36,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b"
+      },
+      {
+        "key": "nut_m6",
+        "id": "hardware_nut_m6",
+        "name": "M6 nut",
+        "quantity": 32,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+        "md5": "0c5aa07f0758332d210758db9c5a2270",
+        "md5_6_alpha": "hcps",
+        "short_url": "https://oom.lt/a/hcps"
+      },
+      {
+        "key": "motor_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+        "name": "M3 \u00d7 6 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+        "md5": "9b2fdc9a5f4148186f0d8cb93c4e7fa5",
+        "md5_6_alpha": "61zh8",
+        "short_url": "https://oom.lt/a/61zh8"
+      },
+      {
+        "key": "stack_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "name": "M3 \u00d7 10 countersunk",
+        "quantity": 20,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "md5": "ff9e24a040b52a97221b37f042e67107",
+        "md5_6_alpha": "9z21w",
+        "short_url": "https://oom.lt/a/9z21w"
+      },
+      {
+        "key": "lid_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+        "name": "M3 \u00d7 12 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+        "md5": "2c6fb230ab08b4e2319686abe673d7e1",
+        "md5_6_alpha": "1qf1u",
+        "short_url": "https://oom.lt/a/1qf1u"
+      },
+      {
+        "key": "flange_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_15_mm_length",
+        "name": "M3 \u00d7 15 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_15_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "instructions",
+      "group": 1
+    },
+    {
+      "kind": "summary",
+      "number": 8
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 6
+}

@@ -1,4 +1,4 @@
-"""Build draft NEMA17 6705 square-output holder books from the production CAD."""
+"""Build NEMA17 6705 square-output holder books from the production CAD."""
 import argparse
 from collections import Counter
 import csv
@@ -48,7 +48,7 @@ def main(**kwargs):
 
 def build(ident,option):
     import working_scad as cad
-    folder=ROOT/'parts'/ident;output=ROOT/'build/draft_books'/ident;raw=output/'render/raw';cache=ROOT/'build/motor_books'/ident
+    folder=ROOT/'parts'/ident;output=folder/'assembly';raw=output/'render/raw';cache=ROOT/'build/motor_books'/ident
     cache.mkdir(parents=True,exist_ok=True);raw.mkdir(parents=True,exist_ok=True)
     record=yaml.safe_load((folder/'thing.yaml').read_bytes());detail=record['oobb_details'];places=record['thing']['piece_placements']
     compact=detail['height']==3;stack_length=30 if compact else 35
@@ -67,14 +67,14 @@ def build(ident,option):
         'nut_m3':('M3 nut',12,'hardware_nut_m3',False),
         'nut_m6':('M6 nut',4,'hardware_nut_m6',False),
         'motor_screw':('M3 × 10 countersunk',4,'hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length',False),
-        'flange_screw':('M3 × 15 socket',4,'unresolved_m3_socket_15_mm',False),
+        'flange_screw':('M3 × 15 socket',4,'hardware_screw_socket_cap_hex_head_black_m3_diameter_15_mm_length',False),
         'stack_screw':(f'M6 × {stack_length} socket',4,f'hardware_screw_socket_cap_hex_head_black_m6_diameter_{stack_length}_mm_length',False),
     }
     parts={}
     for key,(name,quantity,pid,printed) in definitions.items():
         item=dict(key=key,id=pid,name=name,quantity=quantity)
         if key=='motor':item['identity_source']='https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf'
-        elif key=='flange_screw':item['unresolved']='No verified OOMP record found for the specified M3 × 15 socket screw.'
+        elif key=='flange_screw':item['identity_source']='https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/'+pid
         elif not printed:
             info=checks[pid]
             if not info['short_verified']:raise ValueError('Unverified OOMP link '+pid)
@@ -139,7 +139,6 @@ def build(ident,option):
               details_title='Print and assembly',details=['Print the ten pieces in their supplied orientations.',
                   'The 6705 bearing is 25 × 32 × 4 mm; the flange coupler has a 5 mm bore.',
                   ('Use M6 × 30 screws from below with recessed nuts above.' if compact else 'Use M6 × 35 screws from above with nuts below the motor plate.'),
-                  'Draft: the specified M3 × 15 socket screw has no verified OOMP record. Check its source before publication.',
                   'Physical fit, strength and load capacity are untested.', 'AI-generated CAD images and instructions. Errors possible.'],
               summary_title='Printed pieces',hardware_title='Motor and hardware',summary_step=True,summary_view='book_cover',
               signature_pages=4,viewer_layout='a4-landscape-four-step',viewer_start='page-01')

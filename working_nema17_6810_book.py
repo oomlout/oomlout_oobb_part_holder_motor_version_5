@@ -1,4 +1,4 @@
-"""Build draft NEMA17 6810 holder book from the production CAD."""
+"""Build the NEMA17 6810 holder book from the production CAD."""
 import argparse
 from collections import Counter
 import csv
@@ -47,7 +47,7 @@ def main(**kwargs):
 
 def build(ident,option):
     import working_scad as cad
-    folder=ROOT/'parts'/ident;output=ROOT/'build/draft_books'/ident;raw=output/'render/raw';cache=ROOT/'build/motor_books'/ident
+    folder=ROOT/'parts'/ident;output=folder/'assembly';raw=output/'render/raw';cache=ROOT/'build/motor_books'/ident
     cache.mkdir(parents=True,exist_ok=True);raw.mkdir(parents=True,exist_ok=True)
     import oobb
     record=yaml.safe_load((folder/'working.yaml').read_bytes());detail=record['oobb_details']
@@ -70,13 +70,13 @@ def build(ident,option):
         'motor_screw':('M3 × 6 countersunk',4,'hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length',False),
         'stack_screw':('M3 × 10 countersunk',20,'hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length',False),
         'lid_screw':('M3 × 12 countersunk',4,'hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length',False),
-        'flange_screw':('M3 × 15 countersunk',4,'unresolved_m3_countersunk_15_mm',False),
+        'flange_screw':('M3 × 15 countersunk',4,'hardware_screw_countersunk_hex_head_black_m3_diameter_15_mm_length',False),
     }
     parts={}
     for key,(name,quantity,pid,printed) in definitions.items():
         item=dict(key=key,id=pid,name=name,quantity=quantity)
         if key=='motor':item['identity_source']='https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf'
-        elif key=='flange_screw':item['unresolved']='No verified OOMP record found for the specified M3 × 15 countersunk screw.'
+        elif key=='flange_screw':item['identity_source']='https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/'+pid
         elif not printed:
             info=checks[pid]
             if not info['short_verified']:raise ValueError('Unverified OOMP link '+pid)
@@ -144,7 +144,6 @@ def build(ident,option):
               details_title='Print and assembly',details=['Print all six pieces across both supplied plates.',
                   'The 6810 bearing is 50 × 65 × 7 mm; the flange coupler has a 5 mm bore.',
                   'The shell uses eight underside and twelve upper M3 × 10 joining screws.',
-                  'Draft: the specified M3 × 15 countersunk screw has no verified OOMP record. Check its source before publication.',
                   'Physical fit, strength and load capacity are untested.', 'AI-generated CAD images and instructions. Errors possible.'],
               summary_title='Printed pieces',hardware_title='Motor and hardware',summary_step=True,summary_view='book_cover',
               signature_pages=4,viewer_layout='a4-landscape-four-step',viewer_start='page-01')

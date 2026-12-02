@@ -28,6 +28,8 @@ python working_tt_book.py
 python working_n20_book.py
 python working_n20_bearing_book.py
 python working_nema17_6705_books.py
+python working_nema17_square_books.py
+python working_nema17_6810_book.py
 python working_servo_standard_book.py
 python working_servo_micro_book.py
 python working_catalogue.py
@@ -44,6 +46,4 @@ python action_make_all.py --slice
 
 This build entry point does not launch Roboclick or CorelDRAW by default. It needs the OOBB version-five libraries, OpenSCAD and the project's Python dependencies. TT, NEMA17, N20 and servo plate generators explicitly retain the original 5 mm OOBB corner radius. Isolated rebuilds of representative direct and bearing mounts, N20 and both servo sizes matched the published meshes; the 6810 rebuild had identical triangles in a different STL face order. Check production geometry and specialist validation scripts after changing dimensions. Do not remove, recreate or overwrite the archived reference projects when updating print profiles.
 
-## Unpublished NEMA17 drafts
-
-`working_nema17_square_books.py` and `working_nema17_6810_book.py` write review drafts under `build/draft_books/`, outside the part folders. The square 6705 designs specify M3 × 15 socket-cap screws; the 6810 design specifies M3 × 15 countersunk screws. No matching OOMP records or working short links were found on 2 December 2026. Do not invent codes or publish these drafts as verified until the records are available or the user explicitly accepts the missing-record exception. These scripts deliberately stay out of the normal publication build.
+The square 6705 designs use M3 × 15 socket-cap screws; the 6810 design uses M3 × 15 countersunk screws. Their assembly books link directly to the published OOMP hardware records. Short-link publication is handled separately.

@@ -84,6 +84,17 @@ def run(**kwargs):
                    and option.get('output_style') == 'circle' and selected in ident]
         if matches:
             working_nema17_6705_books.main(filter_text=selected)
+        square = [(ident, option) for ident, option in working_3mf.active_designs()
+                  if option['motor_type'] == 'stepper' and option.get('bearing_size') == '6705'
+                  and option.get('output_style') == 'square_3x3' and selected in ident]
+        if square:
+            import working_nema17_square_books
+            working_nema17_square_books.main(filter_text=selected)
+        large = [(ident, option) for ident, option in working_3mf.active_designs()
+                 if option['motor_type'] == 'stepper' and option.get('bearing_size') == '6810' and selected in ident]
+        if large:
+            import working_nema17_6810_book
+            working_nema17_6810_book.main(filter_text=selected)
 
     if kwargs.get("run_navigation", False):
         import working_navigation

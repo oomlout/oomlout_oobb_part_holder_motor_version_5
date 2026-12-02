@@ -133,6 +133,10 @@ def draw_parts_page(pdf, *, data, raw):
             for line in name:
                 baseline -= style["font_body_pt"] + 1
                 pdf.drawCentredString(centre, baseline, line)
+                if part.get("identity_source"):
+                    width = pdfmetrics.stringWidth(line, bold, style["font_body_pt"])
+                    pdf.linkURL(part["identity_source"], (centre-width/2, baseline-1, centre+width/2,
+                                                          baseline+style["font_body_pt"]), thickness=0)
             if code_width:
                 start = centre - code_width/2
                 baseline -= .65*mm + style["font_code_pt"]
