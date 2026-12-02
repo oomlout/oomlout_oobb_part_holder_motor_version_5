@@ -1,0 +1,92 @@
+project: oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 2
+files:
+- file: working.3mf
+  sha256: f8aa22100363be12a4ded4f864ef886bca1454ba90f8a9a01c67404c242d045f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 12 Depth Bearing
+      6705 Clamshell Square 3X3 — plate 1 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl
+    source_sha256:
+    - bb6afe980284dc6d1bfdfb114c7b0b6226f033a41f53aea3143d929ea3e565f8
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    - name: Bearing housing
+      filament: 1
+    printed_pieces: 5
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 12 Depth Bearing
+      6705 Clamshell Square 3X3 — plate 2 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl
+    source_sha256:
+    - bb6afe980284dc6d1bfdfb114c7b0b6226f033a41f53aea3143d929ea3e565f8
+    objects:
+    - name: Hub
+      filament: 1
+    - name: Spacer 1
+      filament: 1
+    - name: Spacer 2
+      filament: 1
+    - name: Spacer 3
+      filament: 1
+    - name: Spacer 4
+      filament: 1
+    printed_pieces: 5
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: f8aa22100363be12a4ded4f864ef886bca1454ba90f8a9a01c67404c242d045f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4622550
+    warnings: ''
+  - plate: 2
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1748265
+    warnings: ''

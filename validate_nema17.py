@@ -61,21 +61,79 @@ def validate(option):
     thing = oobb.get_default_thing(type="nema17_validation")
     drawings.get_holder_motor_stepper_nema17_assembly(thing, **p)
     assert p == original
-    assert p["coupler_flange_diameter_mm"] == 22
-    assert p["coupler_pcd_mm"] == 16
+    supported = p["support"] != "direct"
+    vertical = p["orientation"] == "vertical"
+    compact_vertical = vertical and p["width"] == 3
+    face_m6 = [tuple(center) for center in p.get("face_m6_centers_mm", [])]
+    nut_size = p.get("face_nut_size")
+    mounting_slot = p.get("mounting_slot")
     nut_pockets = [c for c in thing["components_objects"]
                    if c.get("shape") == "oobb_nut" and c.get("type") in ["negative", "n"]]
-    assert nut_pockets and all(c.get("overhang") is True for c in nut_pockets), "Nut print relief disabled"
+    if supported:
+        assert p["coupler_flange_diameter_mm"] == 22
+        assert p["coupler_pcd_mm"] == 16
+        assert nut_pockets and all(c.get("overhang") is True for c in nut_pockets), "Nut print relief disabled"
+    else:
+        expected_nuts = {None: 0, "m3": 8, "m6": 4}[nut_size]
+        assert len(nut_pockets) == expected_nuts and all(c.get("overhang") for c in nut_pockets)
+        assert all(c["radius_name"] == nut_size for c in nut_pockets)
+        assert option["taxonomy_11"] == p["nut_pocket_style"] and not option["taxonomy_12"]
+        assert set(thing["piece_placements"]) == {"holder"}
+        assert set(thing["additional_outputs"]) == {
+            "holder", "assembled_local", "stationary_local", "assembled_printed",
+            "reference_motor", "assembly", "exploded",
+        }
+        for stem in ("output", "rotating_local", "reference_coupler", "check_coupler"):
+            assert not list(folder.glob(stem + ".*")), (folder.name, stem)
     audit = thing["grid_hole_audit"]
     (folder / "grid_hole_audit.json").write_text(json.dumps(audit, indent=2) + "\n")
-    supported = p["support"] != "direct"
     mesh = trimesh.load_mesh(folder / "3dpr.stl")
     solids = mesh.split(only_watertight=False)
     square_clamshell = p["support"] == "6810" or (p["support"] == "6705" and p["output_style"] == "square_3x3")
-    assert len(solids) == (6 if p["support"] == "6810" else 10 if square_clamshell else 9 if supported else 2), (folder.name, len(solids))
+    assert len(solids) == (6 if p["support"] == "6810" else 10 if square_clamshell else 9 if supported else 1), (folder.name, len(solids))
     assert all(s.is_watertight and s.is_winding_consistent and s.volume > 0 for s in solids)
     assert all(abs(s.bounds[0, 2]) < 1e-5 for s in solids), "Piece not on print bed"
     assert np.isclose(mesh.extents[2], p["journal_length_mm"] + 4 if p["support"] == "6810" else option["depth"], atol=.03)
+    if not supported:
+        pitch = p["grid_pitch_mm"]
+        # The tessellated corner arcs can fall slightly inside the nominal bounds.
+        assert np.allclose(mesh.extents[:2], [p["width"] * pitch - 1, p["height"] * pitch - 1], atol=.03)
+        face_candidates = (2 * p["width"] - 1) * (2 * p["height"] - 1)
+        if compact_vertical:
+            face_candidates = len(face_m6) + 8
+        assert len(audit["holder"]) == face_candidates + len(p.get("edge_bore_x_mm", []))
+        audited_nuts = {(r["x"], r["y"], r["radius_name"]) for r in audit["holder"]
+                        if "nut_pocket_depth_mm" in r}
+        assert set(face_m6) == {(-15, 0), (0, -15), (0, 15), (15, 0)}
+        motor_m3 = [(x, y) for x in [-15, 15] for y in [-7.5, 7.5]]
+        motor_m3 += [(y, x) for x, y in motor_m3]
+        positions = {None: [], "m3": motor_m3, "m6": face_m6}[nut_size]
+        assert audited_nuts == {(x, y, nut_size) for x, y in positions}
+        face_holes = {(r["x"], r["y"]): r for r in audit["holder"]
+                      if r["face"] == "motor_face" and r["included"]}
+        assert all(face_holes[x, y]["radius_name"] == "m6" for x, y in face_m6)
+        assert all(face_holes[x, y]["radius_name"] == "m3" for x, y in motor_m3)
+        if mounting_slot:
+            slot_x = mounting_slot["x_mm"]
+            start, end = mounting_slot["y_centres_mm"]
+            replaced = {(r["x"], r["y"]) for r in audit["holder"]
+                        if "M6 adjustment slot" in r["exclusions"] and not r["included"]}
+            assert replaced == {(x, y) for x in (-slot_x, slot_x)
+                                for y in np.arange(start, end + .1, pitch / 2)}
+        pocket_records = [r for r in face_holes.values() if "nut_pocket_depth_mm" in r]
+        pocket_planes = {r["nut_pocket_depth_mm"] for r in pocket_records}
+        assert len(pocket_planes) == bool(nut_size), "Pockets must share one level"
+        assert all(r["nut_loading"] == "motor_face" for r in pocket_records)
+        edge_axes = p.get("edge_bore_x_mm", []) if compact_vertical else []
+        shared_paths = {(r["x"], r["y"]) for r in face_holes.values() if r.get("shares_edge_bolt_path")}
+        assert shared_paths == {(x, y) for x, y in face_m6 + motor_m3 if x in edge_axes}
+        if edge_axes:
+            assert edge_axes == [-15, 15]
+            edge_radius = oobb.gv("hole_radius_m6", "3dpr")
+            assert min(map(abs, edge_axes)) - edge_radius >= 10
+            edge_bottom = p["edge_bore_z_mm"] - edge_radius
+            assert edge_bottom - p["motor_screw_seat_z_mm"] >= 1.2
+            assert all(plane + .6 < edge_bottom for plane in pocket_planes)
     pieces = {name: local_mesh(folder, name, placement)
               for name, placement in thing["piece_placements"].items()}
     for name, part in pieces.items():
@@ -86,11 +144,13 @@ def validate(option):
     # An adjacent material witness distinguishes a real hole from missing stock.
     for name, records in audit.items():
         part = pieces[name]
-        depths = {"holder": [.5, 2.5] if p["support"] == "6810" else [1, 5], "bearing_housing": [1, 3],
+        holder_depths = ([.5, p["depth"] - .5] if not supported else
+                         [.5, 2.5] if p["support"] == "6810" else [1, 5])
+        depths = {"holder": holder_depths, "bearing_housing": [1, 3],
                   "bearing_cap": [.5, 3.5] if p["support"] == "6705" else [.5, 5.5],
                   "hub": [7.5, 9.7], "output_lid": [.3, 3.7] if p["support"] == "6810" else [.3, 2.7],
-                  "output": ([.3, 2.7] if p["support"] == "6705" else [p["journal_length_mm"] + .3, p["journal_length_mm"] + 3.7] if p["support"] == "6810" else
-                             [4 if supported else 1, part.bounds[1, 2] - .5])}
+                  "output": [.3, 2.7] if p["support"] == "6705" else
+                            [p.get("journal_length_mm", 0) + .3, p.get("journal_length_mm", 0) + 3.7]}
         counts[name] = {}
         for rec in records:
             key = rec["face"] + ":" + rec["radius_name"]
@@ -100,6 +160,40 @@ def validate(option):
                 assert rec["exclusions"], rec
                 continue
             radius = oobb.gv("hole_radius_" + rec["radius_name"], "3dpr")
+            if rec.get("axis") == "y":
+                x, z = rec["x"], rec["z"]
+                half_height = (p["height"] * p["grid_pitch_mm"] - 1) / 2
+                # Check the nominal bolt envelope, including at the crossing access passages.
+                for y in np.linspace(-half_height + .1, half_height - .1, 25):
+                    for dx, dz in [(0, 0), (3, 0), (-3, 0), (0, 3), (0, -3)]:
+                        assert not contains(part, [x + dx, y, z + dz]), (rec, y)
+                wall_probes = [-half_height + .1, half_height - .1]
+                if not compact_vertical:
+                    wall_probes.append(0)
+                for y in wall_probes:
+                    assert contains(part, [x, y, z + radius + .3]), rec
+                motor_x = p["motor_pitch_mm"] / 2
+                assert (z - radius > p["motor_screw_seat_z_mm"]
+                        or abs(abs(x) - motor_x) > radius + oobb.gv("screw_countersunk_radius_m3", "3dpr"))
+                assert abs(x) > radius + p["shaft_diameter_mm"] / 2
+                checked += 1
+                continue
+            pocket_depth = rec.get("nut_pocket_depth_mm")
+            if pocket_depth is not None:
+                nut_radius = oobb.gv("nut_radius_" + rec["radius_name"], "3dpr")
+                if rec["radius_name"] == "m6":
+                    radial_angle = math.degrees(math.atan2(rec["y"], rec["x"]))
+                    assert np.isclose((radial_angle - rec["nut_rotation_deg"]) % 60, 30)
+                    assert pocket_depth - oobb.gv("nut_depth_m6", "3dpr") > p["motor_boss_height_mm"]
+                seat_witnesses = 0
+                for angle in np.radians(np.arange(0, 360, 60) + rec["nut_rotation_deg"]):
+                    x = rec["x"] + .95 * nut_radius * math.cos(angle)
+                    y = rec["y"] + .95 * nut_radius * math.sin(angle)
+                    assert not contains(part, [x, y, .2]), (rec, "blocked rear nut entrance")
+                    assert not contains(part, [x, y, pocket_depth - .2]), (rec, "shallow pocket")
+                    seat_witnesses += int(contains(part, [x, y, pocket_depth + .65]))
+                # The motor opening and neighbouring recesses may open a side of the seat.
+                assert seat_witnesses >= 4, (rec, "insufficient nut seat", seat_witnesses)
             for z in depths[name]:
                 point = np.array([rec["x"], rec["y"], z], dtype=float)
                 assert not contains(part, point), (name, rec, point, "blocked hole")
@@ -112,23 +206,59 @@ def validate(option):
             checked += 1
     for x in [-15.5, 15.5]:
         for y in [-15.5, 15.5]:
-            shaft_z = .5 if p["support"] == "6810" else 3
-            top_z = 2.8 if p["support"] == "6810" else 5.8
+            seat = p.get("motor_screw_seat_z_mm", 3 if p["support"] == "6810" else 6)
+            shaft_z = .5 if seat == 3 else seat - 3
+            top_z = seat - .2
             assert not contains(pieces["holder"], [x, y, shaft_z])
             assert contains(pieces["holder"], [x + 1.95, y, shaft_z])
             assert not contains(pieces["holder"], [x + 3.2, y, top_z]), "Missing flush countersink"
             assert contains(pieces["holder"], [x + 2.4, y, shaft_z]), "Countersink removed shaft support"
-    assert not contains(pieces["holder"], [11.1, 0, 1])
-    assert contains(pieces["holder"], [11.4, 0, 1])
+    assert not contains(pieces["holder"], [11.1 / math.sqrt(2), 11.1 / math.sqrt(2), 1])
+    assert contains(pieces["holder"], [11.4 / math.sqrt(2), 11.4 / math.sqrt(2), 1])
+    if not supported:
+        assert 0 < p["motor_screw_length_mm"] - seat <= 4.5
+    if vertical:
+        shaft_probes = [(0, 0)]
+        if compact_vertical:
+            # Stay inside the faceted Ø20 mm cylinder while catching narrower steps.
+            shaft_probes.extend((9.95 * math.cos(angle), 9.95 * math.sin(angle))
+                                for angle in np.arange(16) * math.pi / 8)
+        for z in np.linspace(.5, p["depth"] - .5, 12):
+            for x, y in shaft_probes:
+                assert not contains(pieces["holder"], [x, y, z]), ("blocked shaft opening", x, y, z)
+        if p["width"] == 7:
+            outer_m6 = {(rec["x"], rec["y"]) for rec in audit["holder"]
+                        if rec["face"] == "motor_face" and rec["included"]
+                        and rec["radius_name"] == "m6" and abs(rec["x"]) == 45}
+            assert outer_m6 == {(x, y) for x in [-45, 45] for y in [-15, 0, 15]}
     # Four 16 mm-PCD holes remain distinct from the 15 mm output grid.
-    for x, y in drawings.nema17_flange_centers(**p):
-        assert np.isclose(math.hypot(x, y), 8)
-        if p["support"] != "6810" and (p["support"] != "6705" or square_clamshell):
-            assert not contains(pieces["output"], [x, y, 2 if square_clamshell else 4])
-        if p["support"] == "6705":
-            assert not contains(pieces["hub"], [x, y, 3])
+    if supported:
+        for x, y in drawings.nema17_flange_centers(**p):
+            assert np.isclose(math.hypot(x, y), 8)
+            if p["support"] == "6705":
+                if square_clamshell:
+                    assert not contains(pieces["output"], [x, y, 2])
+                assert not contains(pieces["hub"], [x, y, 3])
     hardware_checks = {}
-    for reference in ["motor", "coupler"] + (["bearing", "stack_fasteners"] if supported else []):
+    if mounting_slot:
+        slot_x = mounting_slot["x_mm"]
+        start, end = mounting_slot["y_centres_mm"]
+        radius = oobb.gv("hole_radius_m6", "3dpr")
+        holder = pieces["holder"]
+        mid_y, mid_z = (start + end) / 2, p["depth"] / 2
+        bolt_paths = []
+        for axis_x in (-slot_x, slot_x):
+            for x, y in [(axis_x - radius - .2, mid_y), (axis_x + radius + .2, mid_y),
+                         (axis_x, start - radius - .2), (axis_x, end + radius + .2)]:
+                assert contains(holder, [x, y, mid_z]), "Missing slot wall or end stop"
+            bolt_paths.append(f"""
+  hull() {{
+    translate([{axis_x},{start},-1]) cylinder(r=3,h={p["depth"] + 2},$fn=64);
+    translate([{axis_x},{end},-1]) cylinder(r=3,h={p["depth"] + 2},$fn=64);
+  }}""")
+        expression = "intersection() { include <holder.scad>; union() {" + "".join(bolt_paths) + "\n} }\n"
+        hardware_checks["slot_travel"] = exact_empty(folder, "slot_travel", expression)
+    for reference in ["motor"] + (["coupler", "bearing", "stack_fasteners"] if supported else []):
         expression = f'intersection() {{ include <assembled_local.scad>; include <reference_{reference}.scad>; }}'
         if reference == "coupler" and p["support"] == "6810":
             # Only the explicit .1 mm diametral barrel/disc press fit may overlap.
@@ -165,7 +295,7 @@ def validate(option):
   rotate([0,0,{angle}]) {{ include <rotating_local.scad>; }}
 }}'''
             hardware_checks["rotor_" + str(angle)] = exact_empty(folder, "rotor_" + str(angle), expression)
-    captured_nuts = 0
+    captured_nuts = sum("nut_pocket_depth_mm" in rec for rec in audit["holder"])
     if p["support"] == "6810":
         lower, cap = pieces["bearing_housing"], pieces["bearing_cap"]
         assert np.isclose(pieces["holder"].extents[2], 3)
@@ -320,7 +450,9 @@ def validate(option):
             assert contains(pieces[upper_name], [x + 3, y, 1.7]), "No top nut skin"
             captured_nuts += 1
     assembled = trimesh.load_mesh(folder / "assembled_local.stl")
-    assert len(assembled.split(only_watertight=False)) == (3 if p["support"] == "6810" else 2), "Unexpected assembled connected parts"
+    assert len(assembled.split(only_watertight=False)) == (
+        3 if p["support"] == "6810" else 2 if supported else 1
+    ), "Unexpected assembled connected parts"
     result = dict(id=folder.name, passed=True, watertight_print_solids=len(solids),
                   print_bounds_mm=mesh.bounds.tolist(), checked_grid_holes=checked,
                   grid_counts=counts, intersection_volumes_mm3=hardware_checks,

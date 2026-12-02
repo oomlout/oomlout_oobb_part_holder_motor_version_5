@@ -1,0 +1,55 @@
+project: Oobb Part Holder Motor Gear N20 3 Width 3 Height 24D5 Depth Testing Nut Grub
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: fc3cf397366baefc80f9fef5e5099dfd3fa516fc60c930373f028c8340f3957d
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_nut_grub
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 24D5 Depth Testing Nut
+      Grub
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_nut_grub/3dpr.stl
+    source_sha256:
+    - 1237c27f17e5708a98cfae8299589dc4375d1375da26842b5c9b2d3f9023bb92
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: fc3cf397366baefc80f9fef5e5099dfd3fa516fc60c930373f028c8340f3957d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2121675
+    warnings: ''

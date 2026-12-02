@@ -1,0 +1,385 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "holder": {
+      "key": "holder",
+      "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/holder",
+      "name": "Front holder",
+      "quantity": 1
+    },
+    "rear_clamp": {
+      "key": "rear_clamp",
+      "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/rear_clamp",
+      "name": "Rear clamp",
+      "quantity": 1
+    },
+    "motor": {
+      "key": "motor",
+      "id": "n20_pololu_reference",
+      "name": "N20 gear motor",
+      "quantity": 1,
+      "identity_source": "https://www.pololu.com/category/60/micro-metal-gearmotors"
+    },
+    "face_screw": {
+      "key": "face_screw",
+      "id": "hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length",
+      "name": "M1.6 \u00d7 4 countersunk",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length",
+      "md5": "fe6de4fe6d41ccc9b628ee93e3642501",
+      "md5_6_alpha": "9xdyc",
+      "short_url": "https://oom.lt/a/9xdyc"
+    },
+    "clamp_screw": {
+      "key": "clamp_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length",
+      "name": "M3 \u00d7 35 countersunk",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length",
+      "md5": "95f241ce827695fea13fb0b2d75fcb03",
+      "md5_6_alpha": "5umgx",
+      "short_url": "https://oom.lt/a/5umgx"
+    },
+    "nut": {
+      "key": "nut",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 6,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b"
+    },
+    "bearing_lower": {
+      "key": "bearing_lower",
+      "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_lower",
+      "name": "Lower bearing seat",
+      "quantity": 1
+    },
+    "bearing_cap": {
+      "key": "bearing_cap",
+      "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_cap",
+      "name": "Bearing cap",
+      "quantity": 1
+    },
+    "spacer": {
+      "key": "spacer",
+      "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer",
+      "name": "Spacer",
+      "quantity": 4
+    },
+    "nut_block": {
+      "key": "nut_block",
+      "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block",
+      "name": "Nut block",
+      "quantity": 4
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "name": "6704 bearing",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "md5": "7edd1090264a248f9e6140547bebe5c5",
+      "md5_6_alpha": "4y780",
+      "short_url": "https://oom.lt/a/4y780"
+    },
+    "bearing_screw": {
+      "key": "bearing_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+      "name": "M3 \u00d7 25 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+      "md5": "e3cd4677d5af0362a39b031e37813ee4",
+      "md5_6_alpha": "8vzgm",
+      "short_url": "https://oom.lt/a/8vzgm"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/3dpr.stl": "764b44236c0c960d51d44a5e6fc564752f63130e9532455cbed809887514fc1c",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/thing.yaml": "c6deae744b5950f35369e5095033c2d4277af583162541883d352f7b41ae0e0e",
+    "working_n20_bearing_book.py": "8047aeaba37371a4d915d8927514727304494ee68d3bf8e520c64ed1ddc2568d",
+    "n20_holders.py": "2f9ac33a15d2f385e2e7efea85b8aa195ad91d6fcaa323d5a703b5b0a34e1b28",
+    "source_file/n20_assembly_oomp_checks.json": "8fb16dbfb3eb1694b30e2a9eb454017caa0a4f733284062e8d57d93faf489084",
+    "source_file/tt_assembly_oomp_checks.json": "05711bf29ceddc75b325a672dcf8f939417793f1cb84976fd230f79633038b55",
+    "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/holder.stl": "5764eee3b3aa0594395c2ee097777e22c0d980e277464c0b01a8ac5b1c671a94",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/rear_clamp.stl": "029fa4fc75cbb216f78c04902423921ad16af45d4a653aecfb06be605ce3a9f4",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_lower.stl": "06da50c9fbd960c24eff4ba26bf8f50bcf0d3f5bf63e2eb2d32f606c4fcd1782",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_cap.stl": "9d3c42cf2ae4203decf918c5e189c071975ad65bd9d98b6fec4cfceb8a02060c",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer_0.stl": "bff1c9938cdd236104955d3dc66a934bf7f8abe7b0597d1eee579e9166a97771",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer_1.stl": "923ee1d1d1feeab22d641fa9f6b65525ec39564098bcc7f377eb1edc93783c19",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer_2.stl": "bff1c9938cdd236104955d3dc66a934bf7f8abe7b0597d1eee579e9166a97771",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer_3.stl": "923ee1d1d1feeab22d641fa9f6b65525ec39564098bcc7f377eb1edc93783c19",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block_0.stl": "a3711870359db70c0408a3ae40db79a049fc176898aade09df84d50494147e6f",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block_1.stl": "6b85e2f91a5355f789cf557dcea07a7b6c63fd05ea069c0fb11e9aa19dcafe79",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block_2.stl": "a3711870359db70c0408a3ae40db79a049fc176898aade09df84d50494147e6f",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block_3.stl": "6b85e2f91a5355f789cf557dcea07a7b6c63fd05ea069c0fb11e9aa19dcafe79",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/reference_motor.stl": "6a008580103a86e277840cb70b6dddbb772d9793f13bdb032a7a67101ef28862",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/reference_face_fasteners.stl": "9c8d775c60d6cc4ccfb35f4c9cd0d778976b84dd311b517e8ae0a5a502319597",
+    "parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/reference_bearing.stl": "27d373c845618df2b09055d56b28e3aa92eaaab08b1ff6ea63598aff3638a3f2",
+    "working_tt_book.py": "a361f6fd77192e5c136583b129893ca508f03d38cbabbd3611e2161764d7ca5f",
+    "working_3mf.py": "7c927d16c7cf3efdc69847bdebc2112db180ea3ae5334bac9d1656f166cccd91",
+    "n20.py": "7b42de5ee480f21a205176a458e60c23083bcf16e06220cc946585c777f7b0d4",
+    "working_scad.py": "0185d6ce5955254f48794e8bf67726d6f12c7404942ebb94e0f2422371413626",
+    "scad_help.py": "282228112c24f12903aa187602bb3f65ecc11d48b098591b7a321b3b1fbc9a4a",
+    "components/motor_book/render.py": "a56a374b252c98b93675b31b6418e4afde90ed63e19ba023063bae50df8c2a5b",
+    "components/motor_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/motor_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/motor_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/motor_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/motor_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/motor_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
+    "components/motor_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "holder",
+    "rear_clamp",
+    "bearing_lower",
+    "bearing_cap",
+    "spacer",
+    "nut_block"
+  ],
+  "configuration_title": "N20 bearing holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Fit the motor to the face plate",
+      "action": "Place the motor behind the front holder and fit two M1.6 \u00d7 4 countersunk face screws.",
+      "loose_parts": {
+        "holder": 1,
+        "motor": 1,
+        "face_screw": 2
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Fit the rear clamp",
+      "action": "Seat two M3 nuts in the rear clamp, fit it to the motor end and insert two M3 \u00d7 35 screws.",
+      "loose_parts": {
+        "rear_clamp": 1,
+        "nut": 2,
+        "clamp_screw": 2
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Build the lower bearing support",
+      "action": "Fit the four spacers and lower bearing seat. Load an M3 nut into each of the four nut blocks below.",
+      "loose_parts": {
+        "bearing_lower": 1,
+        "spacer": 4,
+        "nut_block": 4,
+        "nut": 4
+      }
+    },
+    {
+      "key": "step_04",
+      "title": "Close the bearing cassette",
+      "action": "Seat the 6704 bearing, place the bearing cap and fit the four M3 \u00d7 25 screws.",
+      "loose_parts": {
+        "bearing_cap": 1,
+        "bearing": 1,
+        "bearing_screw": 4
+      }
+    }
+  ],
+  "physical_item_count": 28,
+  "source_sha256": "764b44236c0c960d51d44a5e6fc564752f63130e9532455cbed809887514fc1c",
+  "book": {
+    "cover_title": "N20 bearing holder",
+    "cover_subtitle": "5 \u00d7 3 OOBB / 6704 bearing cassette",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_motor_version_5",
+    "project_name": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp",
+    "details_title": "Print and assembly",
+    "details": [
+      "Print all twelve pieces in the supplied orientations.",
+      "The default rear clamp fits the 25\u201330 mm motor length range; use a 6704 bearing.",
+      "Check the motor and shaft fit with the separate test coupons first.",
+      "Use M1.6 face screws of the specified length; avoid bottoming in the gearbox.",
+      "Physical fit, clamp torque and strength are untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Motor and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "holder",
+        "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/holder",
+        "name": "Front holder",
+        "quantity": 1
+      },
+      {
+        "key": "rear_clamp",
+        "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/rear_clamp",
+        "name": "Rear clamp",
+        "quantity": 1
+      },
+      {
+        "key": "bearing_lower",
+        "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_lower",
+        "name": "Lower bearing seat",
+        "quantity": 1
+      },
+      {
+        "key": "bearing_cap",
+        "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_cap",
+        "name": "Bearing cap",
+        "quantity": 1
+      },
+      {
+        "key": "spacer",
+        "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer",
+        "name": "Spacer",
+        "quantity": 4
+      },
+      {
+        "key": "nut_block",
+        "id": "oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block",
+        "name": "Nut block",
+        "quantity": 4
+      }
+    ],
+    "hardware": [
+      {
+        "key": "motor",
+        "id": "n20_pololu_reference",
+        "name": "N20 gear motor",
+        "quantity": 1,
+        "identity_source": "https://www.pololu.com/category/60/micro-metal-gearmotors"
+      },
+      {
+        "key": "face_screw",
+        "id": "hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length",
+        "name": "M1.6 \u00d7 4 countersunk",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length",
+        "md5": "fe6de4fe6d41ccc9b628ee93e3642501",
+        "md5_6_alpha": "9xdyc",
+        "short_url": "https://oom.lt/a/9xdyc"
+      },
+      {
+        "key": "clamp_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length",
+        "name": "M3 \u00d7 35 countersunk",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length",
+        "md5": "95f241ce827695fea13fb0b2d75fcb03",
+        "md5_6_alpha": "5umgx",
+        "short_url": "https://oom.lt/a/5umgx"
+      },
+      {
+        "key": "nut",
+        "id": "hardware_nut_m3",
+        "name": "M3 nut",
+        "quantity": 6,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b"
+      },
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "name": "6704 bearing",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "md5": "7edd1090264a248f9e6140547bebe5c5",
+        "md5_6_alpha": "4y780",
+        "short_url": "https://oom.lt/a/4y780"
+      },
+      {
+        "key": "bearing_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+        "name": "M3 \u00d7 25 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+        "md5": "e3cd4677d5af0362a39b031e37813ee4",
+        "md5_6_alpha": "8vzgm",
+        "short_url": "https://oom.lt/a/8vzgm"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 12
+}

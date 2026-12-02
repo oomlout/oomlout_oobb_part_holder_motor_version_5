@@ -29,7 +29,7 @@ def run(**kwargs):
 
     kwargs_2 = copy.deepcopy(kwargs)
     #pop run and generate variables from kwargs
-    pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg"]
+    pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg", "run_print_projects", "run_navigation", "run_catalogue", "run_books", "slice_profiles"]
     for key in pop_values:
         kwargs_2.pop(key, None)
 
@@ -54,6 +54,44 @@ def run(**kwargs):
         import working_svg
         working_svg.main(**kwargs_2)
 
+
+    if kwargs.get("run_print_projects", False):
+        import working_3mf
+        working_3mf.main(filter_text=kwargs.get("filter", ""),
+                         slice_profiles=kwargs.get("slice_profiles", False))
+
+    if kwargs.get("run_books", False):
+        import working_tt_book
+        selected = kwargs.get("filter", "")
+        if not selected or selected in working_tt_book.IDENT:
+            working_tt_book.main()
+        import working_n20_book
+        if not selected or selected in working_n20_book.IDENT:
+            working_n20_book.main()
+        import working_n20_bearing_book
+        if not selected or selected in working_n20_bearing_book.IDENT:
+            working_n20_bearing_book.main()
+        import working_servo_standard_book
+        if not selected or selected in working_servo_standard_book.IDENT:
+            working_servo_standard_book.main()
+        import working_servo_micro_book
+        if not selected or selected in working_servo_micro_book.IDENT:
+            working_servo_micro_book.main()
+        import working_nema17_6705_books
+        import working_3mf
+        matches = [(ident, option) for ident, option in working_3mf.active_designs()
+                   if option['motor_type'] == 'stepper' and option.get('bearing_size') == '6705'
+                   and option.get('output_style') == 'circle' and selected in ident]
+        if matches:
+            working_nema17_6705_books.main(filter_text=selected)
+
+    if kwargs.get("run_navigation", False):
+        import working_navigation
+        working_navigation.main()
+
+    if kwargs.get("run_catalogue", False):
+        import working_catalogue
+        working_catalogue.main()
 
     if kwargs.get("run_action", False):
         import working_action

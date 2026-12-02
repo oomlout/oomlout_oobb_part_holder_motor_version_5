@@ -1,0 +1,51 @@
+{
+  "hardware_nut_m3": {
+    "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+    "github_blob_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+    "short_code": "3vb5b",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth": {
+    "github": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+    "github_blob_sha": "a562db51d020255793f30bdd30e2992c6571be8b",
+    "short_code": "4y780",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "motor_dc_gearmotor_tt_plastic_gear_6_volt_48_to_1_reduction": {
+    "github": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_dc_gearmotor_tt_plastic_gear_6_volt_48_to_1_reduction",
+    "github_blob_sha": "0581b9e852fe5a44f5a4fb774a0e6c2975d15bec",
+    "short_code": null,
+    "short_verified": false,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+    "github_blob_sha": "d814f0034cebc4fb5dfed91724c824aa4c0ff7eb",
+    "short_code": "5j422",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+    "github_blob_sha": "d5f0d1c9a6a99b93e35b1e13d22b90e505154aed",
+    "short_code": "7oupv",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+    "github_blob_sha": "e45de02e0d93a2a3d1da76d0143ed662db344379",
+    "short_code": "8vzgm",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+    "github_blob_sha": "1fe1b74d813e01bd04372ba5f18f0fed598f7cc7",
+    "short_code": "89rwc",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "holder": [
+    {
+      "face": "motor_face",
+      "x": -45.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -45.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -45.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -45.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -45.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -37.5,
+      "y": -15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -37.5,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -37.5,
+      "y": 0.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -37.5,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -37.5,
+      "y": 15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -30.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -30.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -30.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -30.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -30.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -22.5,
+      "y": -15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -22.5,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -22.5,
+      "y": 0.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -22.5,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -22.5,
+      "y": 15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -15.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "M3 motor countersink"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -15.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -15.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": [],
+      "nut_pocket_depth_mm": 8.75,
+      "nut_rotation_deg": 150.0,
+      "nut_loading": "motor_face"
+    },
+    {
+      "face": "motor_face",
+      "x": -15.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -15.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "M3 motor countersink"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -7.5,
+      "y": -15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": -7.5,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -7.5,
+      "y": 0.0,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -7.5,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": -7.5,
+      "y": 15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 0.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": [],
+      "nut_pocket_depth_mm": 8.75,
+      "nut_rotation_deg": -120.0,
+      "nut_loading": "motor_face"
+    },
+    {
+      "face": "motor_face",
+      "x": 0.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 0.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 0.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 0.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": [],
+      "nut_pocket_depth_mm": 8.75,
+      "nut_rotation_deg": 60.0,
+      "nut_loading": "motor_face"
+    },
+    {
+      "face": "motor_face",
+      "x": 7.5,
+      "y": -15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 7.5,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 7.5,
+      "y": 0.0,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 7.5,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "motor locating boss"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 7.5,
+      "y": 15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 15.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "M3 motor countersink"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 15.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 15.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": [],
+      "nut_pocket_depth_mm": 8.75,
+      "nut_rotation_deg": -30.0,
+      "nut_loading": "motor_face"
+    },
+    {
+      "face": "motor_face",
+      "x": 15.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 15.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "M3 motor countersink"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 22.5,
+      "y": -15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 22.5,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 22.5,
+      "y": 0.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 22.5,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 22.5,
+      "y": 15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 30.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 30.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 30.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 30.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 30.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": false,
+      "exclusions": [
+        "vertical M6 edge bore"
+      ]
+    },
+    {
+      "face": "motor_face",
+      "x": 37.5,
+      "y": -15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 37.5,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 37.5,
+      "y": 0.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 37.5,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 37.5,
+      "y": 15.0,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 45.0,
+      "y": -15.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 45.0,
+      "y": -7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 45.0,
+      "y": 0.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 45.0,
+      "y": 7.5,
+      "radius_name": "m3",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "motor_face",
+      "x": 45.0,
+      "y": 15.0,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "edge",
+      "axis": "y",
+      "x": -30,
+      "z": 7.5,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    },
+    {
+      "face": "edge",
+      "axis": "y",
+      "x": 30,
+      "z": 7.5,
+      "radius_name": "m6",
+      "included": true,
+      "exclusions": []
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+project: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 9
+files:
+- file: working.3mf
+  sha256: 7c2d7beea9f10f165acc311a83acdc03aa229992a65af5f78d045220f1bb2032
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 1 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Bearing retainer
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 2 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Right clamp
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 3 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Left clamp
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 4 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Female rotor
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 5 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Clamshell
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 6 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Holder
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 7 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Output lid
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 8 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Right spacer
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 9 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Left spacer
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/servo-standard-original.3mf
+template_sha256: b91ebb65f326659ad0d4d56a4bd58996a90d3a83300c73ea70ab21cf3dd60a48
+slice_validation:
+- file: working.3mf
+  sha256: 7c2d7beea9f10f165acc311a83acdc03aa229992a65af5f78d045220f1bb2032
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1522847
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 272338
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 271407
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1308802
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3920135
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1626347
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 230292
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 86809
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 86779
+    warnings: ''

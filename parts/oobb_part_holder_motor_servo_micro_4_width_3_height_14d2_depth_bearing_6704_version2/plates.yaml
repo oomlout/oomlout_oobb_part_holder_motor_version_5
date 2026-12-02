@@ -1,0 +1,74 @@
+project: Oobb Part Holder Motor Servo Micro 4 Width 3 Height 14D2 Depth Bearing 6704
+  Version2
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 28a66db28c5e6d20692188f15e2e8960bc444cb12220c24d45ae2bdf49014dcd
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_motor_servo_micro_4_width_3_height_14d2_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Micro 4 Width 3 Height 14D2 Depth Bearing 6704
+      Version2
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_micro_4_width_3_height_14d2_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - 574f23230d42bb228d8dced4d7975ce2173de05c495e2a7fc1fc560d50d87351
+    objects:
+    - name: Bearing retainer
+      filament: 1
+    - name: Nut block 1
+      filament: 1
+    - name: Nut block 2
+      filament: 1
+    - name: Female rotor
+      filament: 1
+    - name: Bearing support
+      filament: 1
+    - name: Left clamp
+      filament: 1
+    - name: Right clamp
+      filament: 1
+    - name: Clamshell
+      filament: 1
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    printed_pieces: 10
+    notes: Print in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: 28a66db28c5e6d20692188f15e2e8960bc444cb12220c24d45ae2bdf49014dcd
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 10
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6906996
+    warnings: ''

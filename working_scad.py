@@ -36,7 +36,8 @@ def nema17_group(components, pos=None, rot=None, **kwargs):
 
 def nema17_grid(thing, grid_width, grid_height, grid_depth, *, bottom=0, exclusions=(),
                 web=1.2, label="grid", circle_radius=None, nut_centers=(),
-                nut_radius_name="m3", nut_reason="embedded output nut", **kwargs):
+                nut_radius_name="m3", nut_reason="embedded output nut", edge_bores=(),
+                boss_adjacent_m6=(), mounting_slot=None, **kwargs):
     """All M6 15 mm grid holes + M3 intervening 7.5 mm grid holes.
 
     Explicit circular feature envelopes protect seats, motor screws and nuts.
@@ -51,7 +52,18 @@ def nema17_grid(thing, grid_width, grid_height, grid_depth, *, bottom=0, exclusi
             name = "m6" if ix % 2 == 0 and iy % 2 == 0 else "m3"
             radius = oobb.gv("hole_radius_" + name, "3dpr")
             reasons = [reason for cx, cy, r, reason in exclusions
-                       if math.hypot(x - cx, y - cy) < r + radius + web]
+                       if math.hypot(x - cx, y - cy) < r + radius + web
+                       and not ((x, y) in boss_adjacent_m6 and reason == "motor locating boss")]
+            if any(abs(x - cx) < oobb.gv("hole_radius_m6", "3dpr") + radius + web
+                   for cx in edge_bores):
+                reasons.append("vertical M6 edge bore")
+            if mounting_slot:
+                start, end = mounting_slot["y_centres_mm"]
+                nearest_y = min(max(y, start), end)
+                if math.hypot(abs(x) - mounting_slot["x_mm"], y - nearest_y) < (
+                    oobb.gv("hole_radius_m6", "3dpr") + radius + web
+                ):
+                    reasons.append("M6 adjustment slot")
             if circle_radius is not None and math.hypot(x, y) + radius + web > circle_radius:
                 reasons.append("outside circular output")
             for cx, cy in nut_centers:
@@ -82,15 +94,25 @@ def nema17_flange_centers(**kwargs):
 def get_nema17_holder(thing, **kwargs):
     width = kwargs["width"]
     compact_6810 = kwargs["support"] == "6810"
-    depth = 3 if compact_6810 else 6
-    span = width * 15 - 1
+    vertical = kwargs["orientation"] == "vertical"
+    compact_vertical = vertical and width == 3
+    edge_bores = kwargs.get("edge_bore_x_mm", ())
+    face_m6 = {tuple(center) for center in kwargs.get("face_m6_centers_mm", ())}
+    nut_size = kwargs.get("face_nut_size")
+    depth = kwargs["depth"] if kwargs["support"] == "direct" else 3 if compact_6810 else 6
+    half_height = (kwargs["height"] * GRID_PITCH_MM - 1) / 2
+    screw_seat = kwargs.get("motor_screw_seat_z_mm", depth)
+    screw_length = kwargs.get("motor_screw_length_mm", 6 if compact_6810 else 10)
     face = oobb.get_default_thing(type="nema17_motor_face")
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
+    p3["r"] = 5  # Preserve the production plate corner radius.
     p3["width"] = width
     p3["height"] = kwargs["height"]
     p3["depth"] = depth
+    if kwargs["support"] == "direct":
+        p3["r"] = 5  # Match the original direct base plate corners.
     p3["holes"] = False
     p3["zz"] = "bottom"
     p3["pos"] = [0, 0, 0]
@@ -99,18 +121,22 @@ def get_nema17_holder(thing, **kwargs):
     p3["type"] = "negative"
     p3["shape"] = "oobb_hole"
     p3["radius"] = (kwargs["motor_boss_diameter_mm"] + 0.4) / 2
-    p3["depth"] = 8
+    p3["depth"] = 4 if compact_vertical else depth + 2 if kwargs["support"] == "direct" else 8
     p3["pos"] = [0, 0, -1]
     oobb.append_full(face, **p3)
     exclusions = [(0, 0, p3["radius"], "motor locating boss")]
+    if compact_vertical:
+        p3 = copy.deepcopy(p3)
+        p3.update(radius=10, depth=depth - 1, pos=[0, 0, 2])
+        oobb.append_full(face, **p3)
     for x in [-kwargs["motor_pitch_mm"] / 2, kwargs["motor_pitch_mm"] / 2]:
         for y in [-kwargs["motor_pitch_mm"] / 2, kwargs["motor_pitch_mm"] / 2]:
             p3 = copy.deepcopy(kwargs)
             p3["type"] = "negative"
             p3["shape"] = "oobb_screw_countersunk"
             p3["radius_name"] = "m3"
-            p3["depth"] = 6 if compact_6810 else 10
-            p3["pos"] = [x, y, depth]
+            p3["depth"] = screw_length
+            p3["pos"] = [x, y, screw_seat]
             p3["zz"] = "none"
             p3["nut_include"] = False
             p3["overhang"] = True
@@ -131,9 +157,64 @@ def get_nema17_holder(thing, **kwargs):
             p3["overhang"] = True
             p3["clearance"] = "top"
             oobb.append_full(face, **p3)
-    nema17_grid(face, width, kwargs["height"], depth, exclusions=exclusions,
-                label="motor_face", **kwargs)
-    thing["grid_hole_audit"] = face["grid_hole_audit"]
+    records = face.setdefault("grid_hole_audit", [])
+    if not compact_vertical:
+        nema17_grid(face, width, kwargs["height"], depth, exclusions=exclusions,
+                    label="motor_face", edge_bores=edge_bores, boss_adjacent_m6=face_m6, **kwargs)
+    else:
+        face_holes = [(x, y, "m6") for x, y in sorted(face_m6)]
+        for outer in (-15, 15):
+            for half in (-7.5, 7.5):
+                face_holes += [(outer, half, "m3"), (half, outer, "m3")]
+        for x, y, size in face_holes:
+            p3 = copy.deepcopy(kwargs)
+            p3.update(type="negative", shape="oobb_hole", radius_name=size,
+                      depth=depth + 2, pos=[x, y, -1])
+            oobb.append_full(face, **p3)
+            record = dict(face="motor_face", x=x, y=y, radius_name=size, included=True, exclusions=[])
+            if x in edge_bores:
+                record["shares_edge_bolt_path"] = True
+            records.append(record)
+    if slot := kwargs.get("mounting_slot"):
+        start, end = slot["y_centres_mm"]
+        radius = oobb.gv("hole_radius_m6", "3dpr")
+        for x in (-slot["x_mm"], slot["x_mm"]):
+            p3 = copy.deepcopy(kwargs)
+            p3.update(type="negative", shape="oobb_slot", radius_1=radius, radius_2=radius,
+                      width=end - start, depth=depth + 2, zz="middle", rot=[0, 0, 90],
+                      pos=[x, (start + end) / 2, depth / 2])
+            oobb.append_full(face, **p3)
+    if nut_size:
+        half_motor = kwargs["motor_body_mm"] / 2
+        for record in records:
+            x, y = record["x"], record["y"]
+            size = record["radius_name"]
+            if size != nut_size or not record["included"] or max(abs(x), abs(y)) > half_motor:
+                continue
+            if size == "m6" and (x, y) not in face_m6:
+                continue
+            if size == "m6":
+                angle = math.degrees(math.atan2(y, x)) - 30
+                nut_depth = kwargs["face_m6_pocket_depth_mm"]
+            else:
+                angle = -30 if abs(x) > abs(y) else 0
+                nut_depth = oobb.gv("nut_depth_m3", "3dpr")
+            nema17_nut(face, x, y, nut_depth / 2 - .05, radius_name=size,
+                       rotation=angle, pocket_depth=nut_depth, **kwargs)
+            record.update(nut_pocket_depth_mm=nut_depth - .05, nut_rotation_deg=angle,
+                          nut_loading="motor_face")
+    if edge_bores:
+        z = kwargs["edge_bore_z_mm"]
+        for x in edge_bores:
+            p3 = copy.deepcopy(kwargs)
+            p3.update(type="negative", shape="oobb_hole", radius_name="m6",
+                      depth=2 * half_height + 2, rot=[-90, 0, 0],
+                      pos=[x, -half_height - 1, z])
+            oobb.append_full(face, **p3)
+            records.append(
+                dict(face="edge", axis="y", x=x, z=z, radius_name="m6",
+                     included=True, exclusions=[]))
+    thing["grid_hole_audit"] = records
     thing["components"].extend(face["components"])
     thing["components_objects"].extend(face["components_objects"])
 
@@ -145,6 +226,7 @@ def get_nema17_bearing_housing(thing, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
+    p3["r"] = 5  # Preserve the production plate corner radius.
     p3["depth"] = depth
     p3["holes"] = False
     p3["zz"] = "bottom"
@@ -175,6 +257,7 @@ def get_nema17_bearing_cap(thing, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
+    p3["r"] = 5  # Preserve the production plate corner radius.
     p3["depth"] = 2
     p3["holes"] = False
     p3["zz"] = "bottom"
@@ -235,54 +318,6 @@ def get_nema17_hub(thing, **kwargs):
         oobb.append_full(thing, **p3)
 
 
-def get_nema17_output(thing, **kwargs):
-    support = kwargs["support"]
-    shoulder_depth = 0 if support == "direct" else 2.5
-    depth = {"direct": 8, "6705": 9, "6810": 11}[support]
-    width = 5 if support == "6810" else 3
-    if support != "direct":
-        shoulder = NEMA17_BEARINGS[support][3]
-        p3 = copy.deepcopy(kwargs)
-        p3["type"] = "positive"
-        p3["shape"] = "oobb_cylinder"
-        p3["radius"] = shoulder / 2
-        p3["depth"] = shoulder_depth + 0.01
-        p3["zz"] = "bottom"
-        p3["pos"] = [0, 0, 0]
-        oobb.append_full(thing, **p3)
-    p3 = copy.deepcopy(kwargs)
-    p3["type"] = "positive"
-    p3["shape"] = "oobb_plate"
-    p3["width"] = width
-    p3["height"] = width
-    p3["depth"] = depth - shoulder_depth
-    p3["holes"] = False
-    p3["zz"] = "bottom"
-    p3["pos"] = [0, 0, shoulder_depth]
-    oobb.append_full(thing, **p3)
-    exclusions = []
-    for x, y in nema17_flange_centers(**kwargs):
-        p3 = copy.deepcopy(kwargs)
-        p3["type"] = "negative"
-        p3["shape"] = "oobb_hole"
-        p3["radius_name"] = "m3"
-        p3["depth"] = depth + 2
-        p3["pos"] = [x, y, -1]
-        oobb.append_full(thing, **p3)
-        p3 = copy.deepcopy(kwargs)
-        p3["type"] = "negative"
-        p3["shape"] = "oobb_nut"
-        p3["radius_name"] = "m3"
-        p3["depth"] = 3
-        p3["zz"] = "bottom"
-        p3["pos"] = [x, y, depth - 3]
-        p3["overhang"] = True
-        oobb.append_full(thing, **p3)
-        exclusions.append((x, y, oobb.gv("nut_radius_m3", "3dpr"), "flange fixing nut"))
-    nema17_grid(thing, width, width, depth, exclusions=exclusions,
-                web=0.6, label="rotating_output", **kwargs)
-
-
 def get_nema17_spacer(thing, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
@@ -301,12 +336,12 @@ def get_nema17_spacer(thing, **kwargs):
     oobb.append_full(thing, **p3)
 
 
-def nema17_nut(thing, cx, cy, split, *, radius_name="m3", rotation=0, **kwargs):
+def nema17_nut(thing, cx, cy, split, *, radius_name="m3", rotation=0, pocket_depth=None, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "negative"
     p3["shape"] = "oobb_nut"
     p3["radius_name"] = radius_name
-    p3["depth"] = oobb.gv("nut_depth_" + radius_name, "3dpr")
+    p3["depth"] = oobb.gv("nut_depth_" + radius_name, "3dpr") if pocket_depth is None else pocket_depth
     p3["pos"] = [cx, cy, split]
     p3["zz"] = "middle"
     p3["rot"] = [0, 0, rotation]
@@ -347,6 +382,7 @@ def get_nema17_clamshell_half(thing, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
+    p3["r"] = 5  # Preserve the production plate corner radius.
     p3["depth"] = depth
     p3["holes"] = False
     p3["zz"] = "bottom"
@@ -537,6 +573,7 @@ def get_nema17_6810_output_half(thing, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
+    p3["r"] = 5  # Preserve the production plate corner radius.
     p3["width"] = 5
     p3["height"] = 5
     p3["depth"] = 4
@@ -731,6 +768,7 @@ def get_nema17_square_half(thing, **kwargs):
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
+    p3["r"] = 5  # Preserve the production plate corner radius.
     p3["width"] = width
     p3["height"] = width
     p3["depth"] = 3
@@ -923,32 +961,24 @@ def get_holder_motor_stepper_nema17_assembly(thing, **kwargs):
     mount_rot = [0, 0, 0]
     mount_pos = [0, 0, 0]
     # name -> (drawing, assembled local Z, print XY, explode distance)
-    output_z = 20.2 if support == "direct" else 20 + NEMA17_BEARINGS[support][2] + kwargs["bearing_axial_clearance_mm"]
     definitions = {
         "holder": (get_nema17_holder, 0, [0, 0], 0),
-        "output": (get_nema17_output, output_z, [offset, offset], 45),
     }
-    if support != "direct":
-        definitions.update({
-            "bearing_housing": (get_nema17_bearing_housing, 18, [offset, 0], 15),
-            "bearing_cap": (get_nema17_bearing_cap, output_z, [0, offset], 30),
-            "hub": (get_nema17_hub, 18, [2 * offset, offset], 15),
-        })
     if support == "6705":
-        definitions["bearing_housing"] = (get_nema17_clamshell_lower, 18, [offset, 0], 15)
-        definitions["bearing_cap"] = (get_nema17_clamshell_upper, 22.1, [0, offset], 30)
-        definitions["hub"] = (get_nema17_6705_hub, 18, [2 * offset, offset], 15)
         if kwargs["output_style"] == "circle":
             definitions["output"] = (get_nema17_6705_round_lid, 28.2, [offset, offset], 45)
         else:
             definitions["output"] = (get_nema17_square_base, 28.2, [offset, offset], 40)
+        definitions["bearing_housing"] = (get_nema17_clamshell_lower, 18, [offset, 0], 15)
+        definitions["bearing_cap"] = (get_nema17_clamshell_upper, 22.1, [0, offset], 30)
+        definitions["hub"] = (get_nema17_6705_hub, 18, [2 * offset, offset], 15)
+        if kwargs["output_style"] != "circle":
             definitions["output_lid"] = (get_nema17_square_lid, 31.2, [2 * offset, offset + 55], 55)
     elif support == "6810":
+        definitions["output"] = (get_nema17_square_base, 29 - kwargs["journal_length_mm"], [offset, offset], 55)
         definitions["bearing_housing"] = (get_nema17_clamshell_lower, 3, [offset, 0], 15)
         definitions["bearing_cap"] = (get_nema17_clamshell_upper, 9, [0, offset], 30)
-        definitions.pop("hub")
         definitions["coupler_nut_lid"] = (get_nema17_6810_coupler_nut_lid, 23, [2 * offset, offset - 55], 30)
-        definitions["output"] = (get_nema17_square_base, 29 - kwargs["journal_length_mm"], [offset, offset], 55)
         definitions["output_lid"] = (get_nema17_square_lid, 33, [2 * offset, offset + 85], 70)
     thing["additional_outputs"] = {}
     thing["grid_hole_audit"] = {}
@@ -1003,11 +1033,12 @@ def get_holder_motor_stepper_nema17_assembly(thing, **kwargs):
     # Canonical coordinates are useful for reproducible exact interference checks.
     thing["additional_outputs"]["assembled_local"] = copy.deepcopy(printed)
     thing["additional_outputs"]["stationary_local"] = stationary
-    thing["additional_outputs"]["rotating_local"] = rotating
+    if rotating:
+        thing["additional_outputs"]["rotating_local"] = rotating
     thing["additional_outputs"]["assembled_printed"] = [nema17_group(printed, pos=mount_pos, rot=mount_rot, **kwargs)]
-    references = [("reference_motor", get_nema17_reference_motor, -15),
-                  ("reference_coupler", get_nema17_reference_coupler, 15)]
+    references = [("reference_motor", get_nema17_reference_motor, -15)]
     if support != "direct":
+        references.append(("reference_coupler", get_nema17_reference_coupler, 15))
         references.append(("reference_bearing", get_nema17_reference_bearing, 22))
         references.append(("reference_stack_fasteners", get_nema17_reference_stack_fasteners, 0))
     for name, drawing, separation in references:
@@ -1102,6 +1133,10 @@ def tt_v2_add(thing, base, shape, typ="positive", **fields):
         p3.pop(key, None)
     p3.update(type=typ, shape=shape)
     p3.update(copy.deepcopy(fields))
+    if shape == "oobb_plate":
+        # TT V2 production plates used the original 5 mm OOBB corner radius.
+        # Keep it explicit when the shared library default changes.
+        p3.setdefault("r", 5)
     oobb.append_full(thing, **p3)
 
 

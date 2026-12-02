@@ -1,0 +1,372 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "holder": {
+      "key": "holder",
+      "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/holder",
+      "name": "Holder",
+      "quantity": 1
+    },
+    "clamshell": {
+      "key": "clamshell",
+      "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/clamshell",
+      "name": "Clamshell",
+      "quantity": 1
+    },
+    "bridge": {
+      "key": "bridge",
+      "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/bridge",
+      "name": "Bearing bridge",
+      "quantity": 1
+    },
+    "bearing_retainer": {
+      "key": "bearing_retainer",
+      "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/bearing_retainer",
+      "name": "Bearing retainer",
+      "quantity": 1
+    },
+    "motor": {
+      "key": "motor",
+      "id": "motor_dc_gearmotor_tt_plastic_gear_6_volt_48_to_1_reduction",
+      "name": "TT gear motor",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_dc_gearmotor_tt_plastic_gear_6_volt_48_to_1_reduction"
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "name": "6704 bearing",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "md5": "7edd1090264a248f9e6140547bebe5c5",
+      "md5_6_alpha": "4y780",
+      "short_url": "https://oom.lt/a/4y780"
+    },
+    "nut": {
+      "key": "nut",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 10,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b"
+    },
+    "screw_16": {
+      "key": "screw_16",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+      "name": "M3 \u00d7 16 countersunk",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+      "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+      "md5_6_alpha": "5j422",
+      "short_url": "https://oom.lt/a/5j422"
+    },
+    "screw_20": {
+      "key": "screw_20",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+      "name": "M3 \u00d7 20 countersunk",
+      "quantity": 3,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+      "md5": "c5188373a5b20a13a3b281d530b25c6a",
+      "md5_6_alpha": "7oupv",
+      "short_url": "https://oom.lt/a/7oupv"
+    },
+    "screw_25": {
+      "key": "screw_25",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+      "name": "M3 \u00d7 25 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+      "md5": "e3cd4677d5af0362a39b031e37813ee4",
+      "md5_6_alpha": "8vzgm",
+      "short_url": "https://oom.lt/a/8vzgm"
+    },
+    "screw_30": {
+      "key": "screw_30",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+      "name": "M3 \u00d7 30 countersunk",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+      "md5": "d3fd7c6aadb18239bdc2abcc857aa1af",
+      "md5_6_alpha": "89rwc",
+      "short_url": "https://oom.lt/a/89rwc"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/3dpr.stl": "aa76c8904128b1dbfba5924471b9d9b8fb2338fabed74bf2a611b62da9370e69",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/working.yaml": "0388887dadb6d98bede6d4c5c8fa322ff877fd17ee443400164cd04c909638fa",
+    "working_tt_book.py": "a361f6fd77192e5c136583b129893ca508f03d38cbabbd3611e2161764d7ca5f",
+    "working_oomp_populate.py": "8d07d9971630f7bffe8a88ed20a1ab769cf7a01d5d59641a9da5b7485522da4d",
+    "TT_V2.txt": "3b27e606e029ca7ceb12b637237097031916339f0df595edb00216ee05b8f95b",
+    "source_file/tt_assembly_oomp_checks.json": "05711bf29ceddc75b325a672dcf8f939417793f1cb84976fd230f79633038b55",
+    "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/holder.stl": "1715892861c8e803fc58930e2ef887db25b07da144e0c9f3991e3a59647854fe",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/clamshell.stl": "1a7fecf8cf2225dfd829b7f9dc95f24d6fc8bcda87d34e0cd9eed900f67c7326",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/bridge.stl": "3239e974211dbc9eff8794d7b34f97e38f9dd1e074da5759a0a23f564d8f5790",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/bearing_retainer.stl": "e902b4064c84c27c87695d229e7eee7fbeff5e40065c0182044901853badb837",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/reference_motor.stl": "c5e6db4cf2fa5351aa95dd7e119f15d0e7c2c2dd223cf7ba86f102b17741a633",
+    "parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/reference_bearing.stl": "5b7f8b0956a738137dd6113c3e373fa88c03be09217439c97d7d8f9dede18948",
+    "working_scad.py": "0185d6ce5955254f48794e8bf67726d6f12c7404942ebb94e0f2422371413626",
+    "scad_help.py": "282228112c24f12903aa187602bb3f65ecc11d48b098591b7a321b3b1fbc9a4a",
+    "components/motor_book/render.py": "a56a374b252c98b93675b31b6418e4afde90ed63e19ba023063bae50df8c2a5b",
+    "components/motor_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/motor_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/motor_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/motor_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/motor_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/motor_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
+    "components/motor_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "holder",
+    "clamshell",
+    "bridge",
+    "bearing_retainer"
+  ],
+  "configuration_title": "TT motor holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Load the upper nuts",
+      "action": "Place the holder and load four bridge nuts and four shell nuts.",
+      "loose_parts": {
+        "holder": 1,
+        "nut": 8
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Fit the motor and shell",
+      "action": "Fit the TT motor, lower clamshell and two motor nuts; keep the lead exit and shafts clear.",
+      "loose_parts": {
+        "motor": 1,
+        "clamshell": 1,
+        "nut": 2
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Fasten the motor and shell",
+      "action": "Fit four M3 \u00d7 25 shell screws from below and two M3 \u00d7 30 motor screws from above.",
+      "loose_parts": {
+        "screw_25": 4,
+        "screw_30": 2
+      }
+    },
+    {
+      "key": "step_04",
+      "title": "Fit the bearing bridge",
+      "action": "Place the bridge and seat the 6704 bearing.",
+      "loose_parts": {
+        "bridge": 1,
+        "bearing": 1
+      }
+    },
+    {
+      "key": "step_05",
+      "title": "Fit the retainer",
+      "action": "Add the bearing retainer and its three M3 \u00d7 20 screws and one rear M3 \u00d7 16 screw; check free rotation.",
+      "loose_parts": {
+        "bearing_retainer": 1,
+        "screw_16": 1,
+        "screw_20": 3
+      }
+    }
+  ],
+  "physical_item_count": 26,
+  "source_sha256": "aa76c8904128b1dbfba5924471b9d9b8fb2338fabed74bf2a611b62da9370e69",
+  "book": {
+    "cover_title": "TT motor holder",
+    "cover_subtitle": "5 \u00d7 3 OOBB / 6704 bearing",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_motor_version_5",
+    "project_name": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2",
+    "details_title": "Print and assembly",
+    "details": [
+      "Print all four pieces in the supplied orientations.",
+      "Check the motor fit with the separate mounting trial before assembly.",
+      "The motor shown represents the Adafruit 3777 family; check the actual motor.",
+      "Optional shaft couplings are a separate print and are not included in this holder kit.",
+      "Physical fit and load capacity are untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Motor and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "holder",
+        "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/holder",
+        "name": "Holder",
+        "quantity": 1
+      },
+      {
+        "key": "clamshell",
+        "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/clamshell",
+        "name": "Clamshell",
+        "quantity": 1
+      },
+      {
+        "key": "bridge",
+        "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/bridge",
+        "name": "Bearing bridge",
+        "quantity": 1
+      },
+      {
+        "key": "bearing_retainer",
+        "id": "oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/bearing_retainer",
+        "name": "Bearing retainer",
+        "quantity": 1
+      }
+    ],
+    "hardware": [
+      {
+        "key": "motor",
+        "id": "motor_dc_gearmotor_tt_plastic_gear_6_volt_48_to_1_reduction",
+        "name": "TT gear motor",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_motor_version_5/tree/main/parts/motor_dc_gearmotor_tt_plastic_gear_6_volt_48_to_1_reduction"
+      },
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "name": "6704 bearing",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "md5": "7edd1090264a248f9e6140547bebe5c5",
+        "md5_6_alpha": "4y780",
+        "short_url": "https://oom.lt/a/4y780"
+      },
+      {
+        "key": "nut",
+        "id": "hardware_nut_m3",
+        "name": "M3 nut",
+        "quantity": 10,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b"
+      },
+      {
+        "key": "screw_16",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+        "name": "M3 \u00d7 16 countersunk",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+        "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+        "md5_6_alpha": "5j422",
+        "short_url": "https://oom.lt/a/5j422"
+      },
+      {
+        "key": "screw_20",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+        "name": "M3 \u00d7 20 countersunk",
+        "quantity": 3,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+        "md5": "c5188373a5b20a13a3b281d530b25c6a",
+        "md5_6_alpha": "7oupv",
+        "short_url": "https://oom.lt/a/7oupv"
+      },
+      {
+        "key": "screw_25",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+        "name": "M3 \u00d7 25 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+        "md5": "e3cd4677d5af0362a39b031e37813ee4",
+        "md5_6_alpha": "8vzgm",
+        "short_url": "https://oom.lt/a/8vzgm"
+      },
+      {
+        "key": "screw_30",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+        "name": "M3 \u00d7 30 countersunk",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+        "md5": "d3fd7c6aadb18239bdc2abcc857aa1af",
+        "md5_6_alpha": "89rwc",
+        "short_url": "https://oom.lt/a/89rwc"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "instructions",
+      "group": 1
+    },
+    {
+      "kind": "summary",
+      "number": 6
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 4
+}

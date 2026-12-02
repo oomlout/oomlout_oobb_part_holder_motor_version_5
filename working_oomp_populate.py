@@ -7,6 +7,13 @@ import copy
 from oomp_populate_helper import build_oomp_id, write_extras
 
 
+NEMA17_NUT_POCKET_STYLES = {
+    "no_nut_pocket": None,
+    "m3_nut_pocket": "m3",
+    "m6_nut_pocket": "m6",
+}
+
+
 # User selected the centre coupon, D0/Z0, on 2026-11-01. Keep both V2
 # assemblies on this setting when the catalogue and print files regenerate.
 SERVO_ADAPTER_FIT = dict(socket_diameter_adjustment_mm=0,
@@ -161,7 +168,7 @@ def get_options():
             width=width, height=height, depth=depth, variant=variant,
             oobb_name="holder_motor_gear_tt_v2_"+suffix,
             tt_parameters=copy.deepcopy(tt_v2)))
-    for support in ["direct", "6705", "6810"]:
+    for support in ["6705", "6810"]:
         for output_style in (["circle", "square_3x3"] if support == "6705" else ["square"]):
             width = 7 if support == "6810" else 5
             option = {}
@@ -170,19 +177,34 @@ def get_options():
             option["motor_style"] = "nema17"
             option["width"] = width
             option["height"] = width
-            option["depth"] = 8 if support == "direct" else 12
+            option["depth"] = 12
             option["variant"] = "clamshell_" + output_style if support == "6705" else "straight_" + support
             option["orientation"] = "straight"
-            option["output_style"] = output_style
             option["support"] = support
             option["oobb_name"] = "holder_motor_stepper_nema17_assembly"
-            if support != "direct":
-                option["bearing_size"] = support
+            option["output_style"] = output_style
+            option["bearing_size"] = support
             options.append(option)
             if support != "6810":
                 compact = copy.deepcopy(option)
                 compact["height"] = 3
                 options.append(compact)
+    for width, height, depth, variant, orientation in [
+        (5, 3, 6, "straight_direct", "straight"),
+        (5, 3, 6, "straight_slotted", "straight"),
+        (5, 5, 6, "straight_direct", "straight"),
+        (7, 3, 6, "straight_direct", "straight"),
+        (5, 3, 15, "vertical_direct", "vertical"),
+        (7, 3, 15, "vertical_direct", "vertical"),
+        (3, 3, 22.5, "vertical_direct", "vertical"),
+        (3, 3, 22.5, "face_direct", "vertical"),
+    ]:
+        for pocket_style, nut_size in NEMA17_NUT_POCKET_STYLES.items():
+            plate_depth = 9 if orientation == "straight" and nut_size == "m6" else depth
+            options.append(dict(family="assembly", motor_type="stepper", motor_style="nema17",
+                width=width, height=height, depth=plate_depth, variant=variant,
+                orientation=orientation, support="direct", nut_pocket_style=pocket_style,
+                oobb_name="holder_motor_stepper_nema17_assembly"))
     # N20 holder-only production set; shaft experiments live in testing.
     import n20
     for holder in n20.HOLDERS:
@@ -220,6 +242,8 @@ def apply_taxonomy(option):
             taxonomy += ["bearing", "plate", option["bearing_size"]]
     if option["variant"]:
         taxonomy.append(option["variant"])
+    if option.get("nut_pocket_style"):
+        taxonomy.append(option["nut_pocket_style"])
     for index in range(1, 16):
         option[f"taxonomy_{index}"] = taxonomy[index - 1] if index <= len(taxonomy) else ""
     option["grid_pitch_mm"] = 15
@@ -292,16 +316,48 @@ def apply_taxonomy(option):
         option["fit_note"] += " Production adapter locked to user-selected centre coupon D0/Z0, with the native two-layer socket-roof bridge."
     if option["motor_style"] == "nema17":
         option["geometry_reference"] = "source_file/nema17_reference/"
-        option["geometry_note"] = "NEMA17, 5 mm bore metal flange coupler; complete M6/OOBB and M3/OOBE grids except documented mechanical exclusions."
-        option["depth_note"] = "Tallest print-layout piece; see assembly views for installed dimensions."
         option["fit_note"] = "Reference SOYO 42.3 x 42.3 x 38 mm, 24 mm shaft. Boss height 2 mm is an estimate. Physical fits untested."
         option["oobb_details"].update({
             "orientation": option["orientation"], "support": option["support"],
-            "output_style": option["output_style"],
             "motor_body_mm": 42.3, "motor_length_mm": 38,
             "motor_pitch_mm": 31, "motor_boss_diameter_mm": 22,
             "motor_boss_height_mm": 2, "shaft_diameter_mm": 5,
-            "shaft_extension_mm": 24, "coupler_flange_diameter_mm": 22,
+            "shaft_extension_mm": 24,
+        })
+        if option["support"] == "direct":
+            details = option["oobb_details"]
+            pocket_style = option["nut_pocket_style"]
+            nut_size = NEMA17_NUT_POCKET_STYLES[pocket_style]
+            vertical = option["orientation"] == "vertical"
+            compact = option["width"] == 3
+            compact_edge = compact and option["variant"] == "vertical_direct"
+            details.update(nut_pocket_style=pocket_style, face_nut_size=nut_size,
+                face_m6_centers_mm=[[-15, 0], [0, -15], [0, 15], [15, 0]])
+            if vertical:
+                details.update(motor_screw_seat_z_mm=3 if compact_edge else 8 if compact else 15,
+                    motor_screw_length_mm=6 if compact_edge else 12 if compact else 18)
+                if option["variant"] == "vertical_direct":
+                    details.update(edge_bore_x_mm=[-15, 15] if compact else [-30, 30],
+                        edge_bore_z_mm=13 if compact else 7.5)
+            else:
+                details.update(motor_screw_seat_z_mm=option["depth"],
+                    motor_screw_length_mm=12 if nut_size == "m6" else 10)
+            if nut_size == "m6":
+                details["face_m6_pocket_depth_mm"] = 8.8 if vertical else 7.85
+            pocket_note = {None: "Plain face holes.", "m3": "Eight rear-loading M3 half-grid pockets.",
+                           "m6": "Four rear-loading M6 grid pockets."}[nut_size]
+            option["geometry_note"] = "Centred NEMA17 plate with M3 countersinks and OOBB face holes. " + pocket_note
+            if option["variant"] == "straight_slotted":
+                details["mounting_slot"] = {"x_mm": 30, "y_centres_mm": [-15, 15]}
+                option["geometry_note"] += " Parallel M6 adjustment slots replace both outer columns."
+            if compact_edge:
+                option["geometry_note"] += " Two vertical M6 bores at X = ±15 mm clear the Ø20 mm shaft opening. Face and edge bolts on the same axis are alternate fastenings."
+            option["depth_note"] = "Finished thickness along the motor shaft in mm."
+            return
+        option["geometry_note"] = "NEMA17, 5 mm bore metal flange coupler; complete M6/OOBB and M3/OOBE grids except documented mechanical exclusions."
+        option["depth_note"] = "Tallest print-layout piece; see assembly views for installed dimensions."
+        option["oobb_details"].update({
+            "output_style": option["output_style"], "coupler_flange_diameter_mm": 22,
             "coupler_hub_diameter_mm": 10, "coupler_hub_length_mm": 10,
             "coupler_flange_thickness_mm": 2, "coupler_pcd_mm": 16,
             "coupler_nut_lid_diameter_clearance_mm": 0.25,

@@ -1,4 +1,4 @@
-"""Rebuild the seven straight NEMA17 assemblies through the catalogue pipeline."""
+"""Rebuild the straight NEMA17 mounts through the catalogue pipeline."""
 import working
 
 

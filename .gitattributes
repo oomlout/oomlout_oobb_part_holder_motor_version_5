@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.stl binary
+*.3mf binary
+*.pdf binary
+*.py -text
+*.yaml -text
+*.json -text
+*.scad -text
+/TT_V2.txt -text
+/SERVO_MICRO_V2.md -text
+/SERVO_V2.md -text
+/NEMA17.md -text

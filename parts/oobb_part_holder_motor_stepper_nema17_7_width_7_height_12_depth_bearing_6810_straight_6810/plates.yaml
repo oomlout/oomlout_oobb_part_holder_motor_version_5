@@ -1,0 +1,83 @@
+project: oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 2
+files:
+- file: working.3mf
+  sha256: be538d925f4790ac2189d3385e2b17ed76839ca7113e0117926f38f2b8ec3b79
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 7 Height 12 Depth Bearing
+      6810 Straight 6810 — plate 1 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/3dpr.stl
+    source_sha256:
+    - 70c8cf6bab3c7d08d6ef4fe749d3ddcec9fe24113c90a3aa98f69aa16f2295f0
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 7 Height 12 Depth Bearing
+      6810 Straight 6810 — plate 2 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/3dpr.stl
+    source_sha256:
+    - 70c8cf6bab3c7d08d6ef4fe749d3ddcec9fe24113c90a3aa98f69aa16f2295f0
+    objects:
+    - name: Bearing housing
+      filament: 1
+    - name: Coupler nut lid
+      filament: 1
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/nema17-6810-original.3mf
+template_sha256: edb1b8a660bcacc10df1d0aa33fd10ac69fca7ff587fc19cb2ca32a5e3f8331b
+slice_validation:
+- file: working.3mf
+  sha256: be538d925f4790ac2189d3385e2b17ed76839ca7113e0117926f38f2b8ec3b79
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 16858354
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5592490
+    warnings: ''

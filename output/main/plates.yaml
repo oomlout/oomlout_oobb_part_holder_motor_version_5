@@ -1,0 +1,1570 @@
+project: OOBB motor holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 57
+files:
+- file: working.3mf
+  sha256: da9f1f4a0d74532ce89a05e27340d8b493e4c177cc7d3d8dd976bab1a976e2e0
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 1 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Bearing retainer
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 2 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Right clamp
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 3 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Left clamp
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 4 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Female rotor
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 5 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Clamshell
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 6 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Holder
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 7 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Output lid
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 8 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Right spacer
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Standard 5 Width 3 Height 15 Depth Bearing
+      6704 Version2 — plate 9 of 9
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c
+    objects:
+    - name: Left spacer
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+      Separate plates preserve the original print-by-object profile.
+- file: working_2.3mf
+  sha256: 4df8aa06846e7f1e549197ae78666da9e24e99e8a9849b092904d472ce14fc5e
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_holder_motor_servo_micro_4_width_3_height_14d2_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Servo Micro 4 Width 3 Height 14D2 Depth Bearing 6704
+      Version2
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_micro_4_width_3_height_14d2_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - 574f23230d42bb228d8dced4d7975ce2173de05c495e2a7fc1fc560d50d87351
+    objects:
+    - name: Bearing retainer
+      filament: 1
+    - name: Nut block 1
+      filament: 1
+    - name: Nut block 2
+      filament: 1
+    - name: Female rotor
+      filament: 1
+    - name: Bearing support
+      filament: 1
+    - name: Left clamp
+      filament: 1
+    - name: Right clamp
+      filament: 1
+    - name: Clamshell
+      filament: 1
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    printed_pieces: 10
+    notes: Print in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_holder_motor_servo_standard_10_width_8_height_7d45_depth_adapter_fit_test_v1
+    name: Oobb Part Holder Motor Servo Standard 10 Width 8 Height 7D45 Depth Adapter
+      Fit Test V1
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_standard_10_width_8_height_7d45_depth_adapter_fit_test_v1/3dpr.stl
+    source_sha256:
+    - e66554e86f7be87dab5db2ec63bcde92b56f03d9695dcc45abffa92dc8c1ab1e
+    objects:
+    - name: Fit coupon 1
+      filament: 1
+    - name: Fit coupon 2
+      filament: 1
+    - name: Fit coupon 3
+      filament: 1
+    - name: Fit coupon 4
+      filament: 1
+    - name: Fit coupon 5
+      filament: 1
+    - name: Fit coupon 6
+      filament: 1
+    - name: Fit coupon 7
+      filament: 1
+    - name: Fit coupon 8
+      filament: 1
+    - name: Fit coupon 9
+      filament: 1
+    - name: Fit coupon 10
+      filament: 1
+    - name: Fit coupon 11
+      filament: 1
+    - name: Fit coupon 12
+      filament: 1
+    - name: Fit coupon 13
+      filament: 1
+    - name: Fit coupon 14
+      filament: 1
+    - name: Fit coupon 15
+      filament: 1
+    printed_pieces: 15
+    notes: Print in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_holder_motor_servo_micro_10_width_8_height_7d55_depth_adapter_fit_test_v1
+    name: Oobb Part Holder Motor Servo Micro 10 Width 8 Height 7D55 Depth Adapter
+      Fit Test V1
+    source_stls:
+    - parts/oobb_part_holder_motor_servo_micro_10_width_8_height_7d55_depth_adapter_fit_test_v1/3dpr.stl
+    source_sha256:
+    - 9b4018e76799729617709b94d32b61112e183bbd703e13e780af743533e866d9
+    objects:
+    - name: Fit coupon 1
+      filament: 1
+    - name: Fit coupon 2
+      filament: 1
+    - name: Fit coupon 3
+      filament: 1
+    - name: Fit coupon 4
+      filament: 1
+    - name: Fit coupon 5
+      filament: 1
+    - name: Fit coupon 6
+      filament: 1
+    - name: Fit coupon 7
+      filament: 1
+    - name: Fit coupon 8
+      filament: 1
+    - name: Fit coupon 9
+      filament: 1
+    - name: Fit coupon 10
+      filament: 1
+    - name: Fit coupon 11
+      filament: 1
+    - name: Fit coupon 12
+      filament: 1
+    - name: Fit coupon 13
+      filament: 1
+    - name: Fit coupon 14
+      filament: 1
+    - name: Fit coupon 15
+      filament: 1
+    printed_pieces: 15
+    notes: Print in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2
+    name: Oobb Part Holder Motor Gear Tt 5 Width 3 Height 23D5 Depth Bearing 6704
+      Version2
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_tt_5_width_3_height_23d5_depth_bearing_6704_version2/3dpr.stl
+    source_sha256:
+    - aa76c8904128b1dbfba5924471b9d9b8fb2338fabed74bf2a611b62da9370e69
+    objects:
+    - name: Bearing retainer
+      filament: 2
+    - name: Bridge
+      filament: 1
+    - name: Clamshell
+      filament: 2
+    - name: Holder
+      filament: 2
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Use black filament in slot 1 and teal
+      in slot 2.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_holder_motor_gear_tt_5_width_4_height_11d028_depth_testing_shaft_parts
+    name: Oobb Part Holder Motor Gear Tt 5 Width 4 Height 11D028 Depth Testing Shaft
+      Parts
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_tt_5_width_4_height_11d028_depth_testing_shaft_parts/3dpr.stl
+    source_sha256:
+    - a02978e701d07108232b0d84f48201a7703287a0e6349f98c89c579efe278a9f
+    objects:
+    - name: Carrier
+      filament: 1
+    - name: Jaw B
+      filament: 1
+    - name: Jaw A
+      filament: 1
+    - name: Output lid
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_holder_motor_gear_tt_5_width_10_height_23d5_depth_testing_motor_mount
+    name: Oobb Part Holder Motor Gear Tt 5 Width 10 Height 23D5 Depth Testing Motor
+      Mount
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_tt_5_width_10_height_23d5_depth_testing_motor_mount/3dpr.stl
+    source_sha256:
+    - 1a8770443de07593379dfab78436c86c629a3153b1722f0126cb425da9c64886
+    objects:
+    - name: Seat C
+      filament: 1
+    - name: Seat A
+      filament: 1
+    - name: Seat B
+      filament: 1
+    - name: Nut bar
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_holder_motor_gear_tt_8_width_13_height_12_depth_shaft_fit_v2
+    name: Oobb Part Holder Motor Gear Tt 8 Width 13 Height 12 Depth Shaft Fit V2
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_tt_8_width_13_height_12_depth_shaft_fit_v2/3dpr.stl
+    source_sha256:
+    - 2e4becc48f25139c020ee6aeacd28bb7a04193a5f69f3f4c00c2efc6c7b6ea6c
+    objects:
+    - name: Shaft D0 F0
+      filament: 1
+    - name: Shaft D2 F0
+      filament: 1
+    - name: Shaft D1 F0
+      filament: 1
+    - name: Shaft D0 F1
+      filament: 1
+    - name: Shaft D2 F1
+      filament: 1
+    - name: Shaft D1 F1
+      filament: 1
+    - name: Shaft D0 F2
+      filament: 1
+    - name: Shaft D2 F2
+      filament: 1
+    - name: Shaft D1 F2
+      filament: 1
+    - name: Depth 6
+      filament: 1
+    - name: Depth 7
+      filament: 1
+    - name: Depth 8
+      filament: 1
+    - name: Motor pocket
+      filament: 1
+    printed_pieces: 13
+    notes: Print in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_holder_motor_gear_tt_12_width_13_height_16d8_depth_coupling_tests_v2
+    name: Oobb Part Holder Motor Gear Tt 12 Width 13 Height 16D8 Depth Coupling Tests
+      V2
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_tt_12_width_13_height_16d8_depth_coupling_tests_v2/3dpr.stl
+    source_sha256:
+    - c53adea8c9ceab169ffb368457ddc8f532969604cf10f1c327db193c663b2b74
+    objects:
+    - name: Collet cap
+      filament: 1
+    - name: Jaw B
+      filament: 1
+    - name: Jaw A
+      filament: 1
+    - name: Plain adapter
+      filament: 1
+    - name: Pinch adapter
+      filament: 1
+    - name: Stock adapter
+      filament: 1
+    - name: Collet body
+      filament: 1
+    - name: Collet insert
+      filament: 1
+    - name: Carrier
+      filament: 1
+    - name: Output lid
+      filament: 1
+    - name: Legend
+      filament: 1
+    printed_pieces: 11
+    notes: Print in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 5 Height 12 Depth Bearing
+      6705 Clamshell Circle
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/3dpr.stl
+    source_sha256:
+    - fe846ee7a7d18a3ac3f5317e16e65d13f51b3c2a400ece1f859e854cb14b57d0
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Hub
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    - name: Bearing housing
+      filament: 1
+    - name: Spacer 1
+      filament: 1
+    - name: Spacer 2
+      filament: 1
+    - name: Spacer 3
+      filament: 1
+    - name: Spacer 4
+      filament: 1
+    printed_pieces: 9
+    notes: Print in the supplied orientation.
+- file: working_3.3mf
+  sha256: 69f50dc5a2708e46f7b7b1b7be588e4616d3ecf6f4319fbbf62d5c9938037088
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 12 Depth Bearing
+      6705 Clamshell Circle
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/3dpr.stl
+    source_sha256:
+    - dce9de42f0755eaa6dfdc84be849024d3ad65f1ffb3d11ae5d1831030f73041e
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Hub
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    - name: Bearing housing
+      filament: 1
+    - name: Spacer 1
+      filament: 1
+    - name: Spacer 2
+      filament: 1
+    - name: Spacer 3
+      filament: 1
+    - name: Spacer 4
+      filament: 1
+    printed_pieces: 9
+    notes: Print in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_square_3x3
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 5 Height 12 Depth Bearing
+      6705 Clamshell Square 3X3 — plate 1 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl
+    source_sha256:
+    - 2a2c6c59837fd24d24fca7466535e7bce3682bfd874505d1e0f8dcd8f70fef6b
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    - name: Bearing housing
+      filament: 1
+    printed_pieces: 5
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_square_3x3
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 5 Height 12 Depth Bearing
+      6705 Clamshell Square 3X3 — plate 2 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl
+    source_sha256:
+    - 2a2c6c59837fd24d24fca7466535e7bce3682bfd874505d1e0f8dcd8f70fef6b
+    objects:
+    - name: Hub
+      filament: 1
+    - name: Spacer 1
+      filament: 1
+    - name: Spacer 2
+      filament: 1
+    - name: Spacer 3
+      filament: 1
+    - name: Spacer 4
+      filament: 1
+    printed_pieces: 5
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 12 Depth Bearing
+      6705 Clamshell Square 3X3 — plate 1 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl
+    source_sha256:
+    - bb6afe980284dc6d1bfdfb114c7b0b6226f033a41f53aea3143d929ea3e565f8
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    - name: Bearing housing
+      filament: 1
+    printed_pieces: 5
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 12 Depth Bearing
+      6705 Clamshell Square 3X3 — plate 2 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl
+    source_sha256:
+    - bb6afe980284dc6d1bfdfb114c7b0b6226f033a41f53aea3143d929ea3e565f8
+    objects:
+    - name: Hub
+      filament: 1
+    - name: Spacer 1
+      filament: 1
+    - name: Spacer 2
+      filament: 1
+    - name: Spacer 3
+      filament: 1
+    - name: Spacer 4
+      filament: 1
+    printed_pieces: 5
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 7 Height 12 Depth Bearing
+      6810 Straight 6810 — plate 1 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/3dpr.stl
+    source_sha256:
+    - 70c8cf6bab3c7d08d6ef4fe749d3ddcec9fe24113c90a3aa98f69aa16f2295f0
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Output lid
+      filament: 1
+    - name: Output
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 7 Height 12 Depth Bearing
+      6810 Straight 6810 — plate 2 of 2
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/3dpr.stl
+    source_sha256:
+    - 70c8cf6bab3c7d08d6ef4fe749d3ddcec9fe24113c90a3aa98f69aa16f2295f0
+    objects:
+    - name: Bearing housing
+      filament: 1
+    - name: Coupler nut lid
+      filament: 1
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Print every plate for the complete design.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 6 Depth Straight
+      Direct No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - 2599a27caf6c5ce13e5a372360392f3e3c3c6d7e20aa4c17c0c0967fe18bc3eb
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 6 Depth Straight
+      Direct M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - e9d7f9f59f45c1fa42903e5c81e1d104b74846e58e820fb169e2105596f439b0
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+- file: working_4.3mf
+  sha256: 439051d734c0317f530ea05913e0b7d95525b02fbc1fd969834ffba92f45e7f2
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 9 Depth Straight
+      Direct M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - 294ab600afa58521c47c8d3e6c1d9eaa5c5dd546e7bafd6c43e039faf9c1c482
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_slotted_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 6 Depth Straight
+      Slotted No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_slotted_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - 2b3e928d80ab947c4c7a9d2a6b85d0d6fd70f384481680c77b6f27558952e04d
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_slotted_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 6 Depth Straight
+      Slotted M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_slotted_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - e66256ae66ecd5e2db7553221a3a1fe0b5e1dfd171e6df73e769d93dbbd14100
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_slotted_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 9 Depth Straight
+      Slotted M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_slotted_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - 745a51a5c4154d76eca6ae055f492041b711cf399d73c5cbe0da1306be76ae4d
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_5_height_6_depth_straight_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 5 Height 6 Depth Straight
+      Direct No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_6_depth_straight_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - d2e1e109e290dfe57a7c994e10c68b90b75c7c683f074cce680da048168bf8e1
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_5_height_6_depth_straight_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 5 Height 6 Depth Straight
+      Direct M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_6_depth_straight_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - f1899914861cc444ffdd0be4f406274ce2731bb33d82846d59db408c53d604b4
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_5_height_9_depth_straight_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 5 Height 9 Depth Straight
+      Direct M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_9_depth_straight_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - a7e546327d0d3fa11701ae914f6dd61c539d281dd37fc8bf2ac0d484ac00bf63
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_3_height_6_depth_straight_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 3 Height 6 Depth Straight
+      Direct No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_6_depth_straight_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - 7e4b56c4088a8e54fe5bc525a27374c224c5815293bc8c77de472d73a2bf5c6a
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_3_height_6_depth_straight_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 3 Height 6 Depth Straight
+      Direct M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_6_depth_straight_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - b2f9d3b0dd9079710ce1b3580e2e7824cc2f474916da7173e3a193de7f310343
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+- file: working_5.3mf
+  sha256: c5571601df3e10e445e7fc8fdac78d4c6f9e9b44d8ee40d8844517671a006273
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_3_height_9_depth_straight_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 3 Height 9 Depth Straight
+      Direct M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_9_depth_straight_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - f2e5b0c6b40e17e9aca1c55ad137715ed5ac6c211e4dadd831a11b4ae391b6b8
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 15 Depth Vertical
+      Direct No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - da13c9e33b615f74ba35a349f3c223adcc5d7787adce7cd30db3d3059e1f3f98
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 15 Depth Vertical
+      Direct M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - 0df9b2fcd6d6254ba024d206126cae4d7e33193cd70f68d5a1aa9f08f4d04858
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 5 Width 3 Height 15 Depth Vertical
+      Direct M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - a1cd1e53095db0ccbee313d45e52dac296141b62fdba8cdd4b940d8cf8c6702e
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 3 Height 15 Depth Vertical
+      Direct No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - 938094eb192624233c0b0e5785c80db93b8be93bbe881c253fde891c12c9c662
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 3 Height 15 Depth Vertical
+      Direct M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - db77ad46c8c304fd2b36fbd8ae8a887fbe1a80a04eac9508b3698baf40ed56ca
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 7 Width 3 Height 15 Depth Vertical
+      Direct M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - 9ee90f0291f773b7aefe70d29e2d20bb51cac3666dce2df07fd04e9e0247038b
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 3 Width 3 Height 22D5 Depth Vertical
+      Direct No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - cb81c770a470ee63cd8da86eef51acc8c186cff66966116e9ade19e15c71aefb
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 3 Width 3 Height 22D5 Depth Vertical
+      Direct M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - 26c35231130e47bd46767061f2a6f38319bc9126b5663d3f3b790c87ece2a80b
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+- file: working_6.3mf
+  sha256: db3a641c480b45ac7790a05a2318233735dbd89708f0ea54542be37ca55e1d2c
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 3 Width 3 Height 22D5 Depth Vertical
+      Direct M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - bd93098c3e043b88a99627e654fb7b8c20c0f25dd76c24e0c8d1845500d034de
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_no_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 3 Width 3 Height 22D5 Depth Face Direct
+      No Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_no_nut_pocket/3dpr.stl
+    source_sha256:
+    - efcf7a7b55e126c64e03c9442d6351d97d64e445b07e6221b964374afaa69619
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_m3_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 3 Width 3 Height 22D5 Depth Face Direct
+      M3 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_m3_nut_pocket/3dpr.stl
+    source_sha256:
+    - 6be8bcf64ec77d242c4242771ba10039258155ad7c740498de538438fdeaee06
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_m6_nut_pocket
+    name: Oobb Part Holder Motor Stepper Nema17 3 Width 3 Height 22D5 Depth Face Direct
+      M6 Nut Pocket
+    source_stls:
+    - parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_m6_nut_pocket/3dpr.stl
+    source_sha256:
+    - db60d7f747c56cb5f172e5a644adf036b05c684590422f8998d95dd80ef9308a
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_6_depth_through_plate_front_screw_clamp
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 6 Depth Through Plate Front
+      Screw Clamp
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_6_depth_through_plate_front_screw_clamp/3dpr.stl
+    source_sha256:
+    - 5d8d428d5ac94b4ebc8211cf9110ad171e0e2f551e46f582c51d0974469938da
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Rear clamp
+      filament: 1
+    printed_pieces: 2
+    notes: Print in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp
+    name: Oobb Part Holder Motor Gear N20 5 Width 3 Height 6D5 Depth Bearing 6704
+      Bearing Cassette Front Screw Clamp
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/3dpr.stl
+    source_sha256:
+    - 764b44236c0c960d51d44a5e6fc564752f63130e9532455cbed809887514fc1c
+    objects:
+    - name: Holder
+      filament: 1
+    - name: Rear clamp
+      filament: 1
+    - name: Bearing cap
+      filament: 1
+    - name: Bearing lower
+      filament: 1
+    - name: Spacer 1
+      filament: 1
+    - name: Nut block 1
+      filament: 1
+    - name: Nut block 2
+      filament: 1
+    - name: Nut block 3
+      filament: 1
+    - name: Nut block 4
+      filament: 1
+    - name: Spacer 2
+      filament: 1
+    - name: Spacer 3
+      filament: 1
+    - name: Spacer 4
+      filament: 1
+    printed_pieces: 12
+    notes: Print in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_split_clamp
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 24D5 Depth Testing Split
+      Clamp
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_split_clamp/3dpr.stl
+    source_sha256:
+    - 78918920bad06ce8172e55806145a2133b118c00f76fc4df51b7364bbdfad9d5
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_nut_grub
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 24D5 Depth Testing Nut
+      Grub
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_nut_grub/3dpr.stl
+    source_sha256:
+    - 1237c27f17e5708a98cfae8299589dc4375d1375da26842b5c9b2d3f9023bb92
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_metal_hub
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 24D5 Depth Testing Metal
+      Hub
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_metal_hub/3dpr.stl
+    source_sha256:
+    - aa734693329884e5d1c61b082a811cacad05499fa887ac859999b6abcb794190
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+- file: working_7.3mf
+  sha256: e78b11e3857d0d61c8b66edfcd889e827be4fd5e1e6f7426e95bbbb8fd3b608b
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_21d78_depth_testing_taper_collet
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 21D78 Depth Testing Taper
+      Collet
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_21d78_depth_testing_taper_collet/3dpr.stl
+    source_sha256:
+    - 72242f6e59c185e920bfc219c4c893bda3ec28765058af377341f4fba5d08095
+    objects:
+    - name: Rotor
+      filament: 1
+    - name: Collet insert
+      filament: 1
+    - name: Collet cap
+      filament: 1
+    printed_pieces: 3
+    notes: Print in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_press_fit
+    name: Oobb Part Holder Motor Gear N20 3 Width 3 Height 24D5 Depth Testing Press
+      Fit
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_3_width_3_height_24d5_depth_testing_press_fit/3dpr.stl
+    source_sha256:
+    - 9ad3e9949620b729bfb8c856e61af3e84c73b578898b1655a8bb9b6dddd876a5
+    objects:
+    - name: Printable part
+      filament: 1
+    printed_pieces: 1
+    notes: Print in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_holder_motor_gear_n20_5_width_5_height_10_depth_fit_coupons
+    name: Oobb Part Holder Motor Gear N20 5 Width 5 Height 10 Depth Fit Coupons
+    source_stls:
+    - parts/oobb_part_holder_motor_gear_n20_5_width_5_height_10_depth_fit_coupons/3dpr.stl
+    source_sha256:
+    - 5ccb8f58637a7b9520d6641af64a7d10b86815e121540099a1543159f15bbc73
+    objects:
+    - name: Shaft 0.00
+      filament: 1
+    - name: Shaft 0.05
+      filament: 1
+    - name: Shaft 0.10
+      filament: 1
+    - name: Shaft 0.15
+      filament: 1
+    - name: Motor 0.15
+      filament: 1
+    - name: Motor 0.25
+      filament: 1
+    - name: Motor 0.35
+      filament: 1
+    - name: M3 screw and nut
+      filament: 1
+    - name: M6 screw and nut
+      filament: 1
+    printed_pieces: 9
+    notes: Print in the supplied orientation.
+makerworld:
+  design_type: Original
+  model_name: OOBB motor holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB motor holders · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB motor holders · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB motor holders · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB motor holders · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB motor holders · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB motor holders · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB motor holders · 55–57
+    description: Catalogue plates 55–57. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: da9f1f4a0d74532ce89a05e27340d8b493e4c177cc7d3d8dd976bab1a976e2e0
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1650442
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 272318
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 271387
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1384457
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4317206
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1685233
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 235220
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 86789
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 86759
+    warnings: ''
+- file: working_2.3mf
+  sha256: 4df8aa06846e7f1e549197ae78666da9e24e99e8a9849b092904d472ce14fc5e
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 10
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6906996
+    warnings: ''
+  - plate: 2
+    objects: 15
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3594530
+    warnings: ''
+  - plate: 3
+    objects: 15
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3644413
+    warnings: ''
+  - plate: 4
+    objects: 4
+    filament_changes: 41
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 9423378
+    warnings: ''
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1581902
+    warnings: ''
+  - plate: 6
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2212976
+    warnings: ''
+  - plate: 7
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4169789
+    warnings: ''
+  - plate: 8
+    objects: 11
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4355862
+    warnings: ''
+  - plate: 9
+    objects: 9
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8984117
+    warnings: ''
+- file: working_3.3mf
+  sha256: 69f50dc5a2708e46f7b7b1b7be588e4616d3ecf6f4319fbbf62d5c9938037088
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 9
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5385468
+    warnings: ''
+  - plate: 2
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8252246
+    warnings: ''
+  - plate: 3
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1749582
+    warnings: ''
+  - plate: 4
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4623266
+    warnings: ''
+  - plate: 5
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1749430
+    warnings: ''
+  - plate: 6
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13192603
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3411512
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1852169
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2118092
+    warnings: ''
+- file: working_4.3mf
+  sha256: 439051d734c0317f530ea05913e0b7d95525b02fbc1fd969834ffba92f45e7f2
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2658024
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1585082
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1859505
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2263321
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3274153
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3548653
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4847336
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2611586
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2898914
+    warnings: ''
+- file: working_5.3mf
+  sha256: c5571601df3e10e445e7fc8fdac78d4c6f9e9b44d8ee40d8844517671a006273
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3823498
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3908693
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4202088
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3816850
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5878559
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6151058
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5751858
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4531431
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4811894
+    warnings: ''
+- file: working_6.3mf
+  sha256: db3a641c480b45ac7790a05a2318233735dbd89708f0ea54542be37ca55e1d2c
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4290541
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3956086
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4245830
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3712760
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1306015
+    warnings: ''
+  - plate: 6
+    objects: 12
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4644448
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2152440
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2121542
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2020384
+    warnings: ''
+- file: working_7.3mf
+  sha256: e78b11e3857d0d61c8b66edfcd889e827be4fd5e1e6f7426e95bbbb8fd3b608b
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2549556
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1942396
+    warnings: ''
+  - plate: 3
+    objects: 9
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1368904
+    warnings: ''

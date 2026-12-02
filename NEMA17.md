@@ -1,23 +1,79 @@
-# Straight NEMA17 holders
+# NEMA17 motor holders
 
-![Current assemblies](outputs/nema17/overview.png)
+![Straight base plates and bearing mounts](outputs/nema17/overview.png)
 
-All motor fixings use native **`oobb_screw_countersunk`**. Direct/6705 use
-M3 × 10 screws in a 6 mm plate (4 mm motor engagement); the 6810 uses **M3 × 6
-in a 3 mm plate** (3 mm engagement). Heads finish flush. The reference motor
+All motor fixings use native **`oobb_screw_countersunk`**. The 6 mm straight
+and 6705 plates use M3 × 10 screws for 4 mm of motor engagement. The 9 mm
+straight M6-pocket plates use M3 × 12 screws for 3 mm of engagement.
+The 6810 uses M3 × 6 screws in a 3 mm plate. The reference motor
 has 4.5 mm-deep threads. Countersunk lengths include the head.
 
 All NEMA17 internal nut pockets use native OOBB **`overhang=True`** stepped
 bridge relief. Quoted pocket depths and face skins describe the hex recess;
 the relief extends locally beyond its ends to ease printing.
 
-There are seven active straight mounts. Face, foot and side/angled catalogue
+There are 24 direct holders and five bearing mounts. Earlier face, foot and side/angled catalogue
 entries are retired under `outputs/nema17_previous_catalogue/before_clamshell/`,
 along with their models and previous source. No right-angle bracket remains.
 
+## Direct base plates
+
+Each layout has one of three final taxonomy levels. The last folder and
+the catalogue ID use the same name.
+
+- `no_nut_pocket` has plain OOBB face holes.
+- `m3_nut_pocket` has eight M3 pockets on the half-grid at
+  `(±15, ±7.5)` and `(±7.5, ±15)` mm.
+- `m6_nut_pocket` has four M6 pockets on the main grid at
+  `(±15, 0)` and `(0, ±15)` mm.
+
+All pockets open onto the rear motor face and share one depth per plate.
+Insert the nuts straight into that face before mounting the motor.
+M6 hex flats face inward. The extra depth on the straight M6-pocket plates
+lets a full-height M6 nut seat ahead of the motor boss.
+
+| Layout | `no_nut_pocket` | `m3_nut_pocket` | `m6_nut_pocket` |
+| --- | --- | --- | --- |
+| 5×3 straight | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_direct_no_nut_pocket/3dpr.stl) | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_direct_m3_nut_pocket/3dpr.stl) | [9 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_direct_m6_nut_pocket/3dpr.stl) |
+| 5×3 straight with adjustment slots | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_slotted_no_nut_pocket/3dpr.stl) | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_6_depth_straight_slotted_m3_nut_pocket/3dpr.stl) | [9 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_slotted_m6_nut_pocket/3dpr.stl) |
+| 5×5 straight | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_6_depth_straight_direct_no_nut_pocket/3dpr.stl) | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_6_depth_straight_direct_m3_nut_pocket/3dpr.stl) | [9 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_9_depth_straight_direct_m6_nut_pocket/3dpr.stl) |
+| 7×3 straight | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_6_depth_straight_direct_no_nut_pocket/3dpr.stl) | [6 mm STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_6_depth_straight_direct_m3_nut_pocket/3dpr.stl) | [9 mm STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_9_depth_straight_direct_m6_nut_pocket/3dpr.stl) |
+| 5×3 vertical | [15 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_no_nut_pocket/3dpr.stl) | [15 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_m3_nut_pocket/3dpr.stl) | [15 mm STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_15_depth_vertical_direct_m6_nut_pocket/3dpr.stl) |
+| 7×3 vertical | [15 mm STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_no_nut_pocket/3dpr.stl) | [15 mm STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_m3_nut_pocket/3dpr.stl) | [15 mm STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_3_height_15_depth_vertical_direct_m6_nut_pocket/3dpr.stl) |
+| 3×3 with vertical M6 bores | [22.5 mm STL](parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_no_nut_pocket/3dpr.stl) | [22.5 mm STL](parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_m3_nut_pocket/3dpr.stl) | [22.5 mm STL](parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_vertical_direct_m6_nut_pocket/3dpr.stl) |
+| 3×3 face plate | [22.5 mm STL](parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_no_nut_pocket/3dpr.stl) | [22.5 mm STL](parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_m3_nut_pocket/3dpr.stl) | [22.5 mm STL](parts/oobb_part_holder_motor_stepper_nema17_3_width_3_height_22d5_depth_face_direct_m6_nut_pocket/3dpr.stl) |
+
+The slotted plate replaces both outer columns with parallel slots at
+X = ±30 mm. Their end centres are at Y = ±15 mm. Each slot is 6.5 mm wide
+and 36.5 mm long overall, giving two M6 bolts 30 mm of nominal travel together.
+
+### Vertical and 3×3 mounting
+
+The 5×3 and 7×3 vertical plates use four M3 × 18 countersunk motor screws.
+Their vertical M6 bores are at X = ±30 mm. The 7×3 also has the outer face
+columns at X = ±45 mm.
+
+Both 3×3 plates have a full-depth Ø20 mm shaft opening and a Ø22.4 mm
+motor-boss recess. The 3×3 face plate uses four M3 × 12 countersunk motor screws.
+The 3×3 vertical plate uses four M3 × 6 countersunk motor screws in 3 mm
+seats. Fit them before the top-through M6 bolts at X = ±15 mm and Z = 13 mm.
+Those M6 bolts clear the shaft opening and the seated rear nuts.
+
+On the 3×3 vertical plate, choose either a top-through bolt or the face
+bolts at X = ±15 mm on each side. Their shank paths cross. The face bolts
+at X = 0 and X = ±7.5 mm clear both vertical bolts.
+
+At the standard 7.5 mm face spacing, M3 and M6 pockets at the same depth
+overlap by at least 0.62 mm. The 12 mm thickness calculation in the diagram
+covers motor screws and top-through bolts alone. [Clearance diagram](source_file/nema17_reference/vertical_3x3_clearance.svg)
+
+Run `python render_nema17_vertical.py` with Blender on PATH after exporting
+the STLs to regenerate the [vertical contact sheet](outputs/nema17/vertical_contact_sheet.png).
+
+## Bearing mounts
+
 | Option | Output | Complete print layout |
 | --- | --- | --- |
-| Direct | 44 × 44 mm square; motor's own bearings | [STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_8_depth_straight_direct/3dpr.stl) |
 | 6705 circular clamshell | 29 mm circle; four embedded M3 output nuts | [STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/3dpr.stl) |
 | 6705 raised 3×3 clamshell | 44 × 44 mm raised square; eight embedded M3 output nuts | [STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl) |
 | 6810 clamshell | 12 mm shell; 74 × 74 mm split square with embedded nuts | [STL](parts/oobb_part_holder_motor_stepper_nema17_7_width_7_height_12_depth_bearing_6810_straight_6810/3dpr.stl) |
@@ -27,7 +83,6 @@ versions are also available:
 
 | 5×3 option | Complete print layout |
 | --- | --- |
-| Direct | [STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_8_depth_straight_direct/3dpr.stl) |
 | 6705 circular | [STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/3dpr.stl) |
 | 6705 raised 3×3 square | [STL](parts/oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_square_3x3/3dpr.stl) |
 
@@ -36,7 +91,7 @@ retains the larger footprint.
 
 Individual SCAD/STL/PNG pieces, assembled/exploded views and reference hardware
 are beside each STL. Hardware is excluded from printable files. The motor
-plate is 74 × 44 or 74 × 74 mm for direct/6705 and 104 × 104 mm for 6810.
+plate is 74 × 44 or 74 × 74 mm for 6705 and 104 × 104 mm for 6810.
 
 ## 6705 clamshell and embedded nuts
 
@@ -267,12 +322,12 @@ Coordinates use motor face Z=0, with motor behind it and shaft towards +Z.
 | Journal / housing diametral allowance | 0.15 / 0.3 mm |
 | Bearing total axial allowance | 0.2 mm |
 
-| Hardware | Direct | 6705 circle | 6705 square | 6810 |
+| Hardware | 6 mm straight direct | 6705 circle | 6705 square | 6810 |
 | --- | --- | --- | --- | --- |
 | M3 × 10 countersunk motor screws | 4 | 4 | 4 | — |
 | M3 × 6 countersunk motor screws | — | — | — | 4 |
-| M3 socket flange screws | 4 × 10 mm | 4 × 5 mm | 4 × 15 mm | — |
-| M3 flange nuts | 4 | 4 | 4 | 4 |
+| M3 socket flange screws | — | 4 × 5 mm | 4 × 15 mm | — |
+| M3 flange nuts | — | 4 | 4 | 4 |
 | Captured M3 output nuts | — | 4 | 8 | 8 |
 | M3 × 10 countersunk plate/shell screws + nuts | — | — | — | 20 each |
 | M3 × 15 countersunk flange/output screws | — | — | — | 4 |
@@ -284,11 +339,10 @@ Coordinates use motor face Z=0, with motor behind it and shaft towards +Z.
 | Printed 12 mm spacers | — | 4 | 4 | — |
 | External bearing | — | 6705 | 6705 | 6810 |
 
-Each version needs a 5 mm-bore flange coupler and its grub screw. Socket lengths
+Each bearing version needs a 5 mm-bore flange coupler and its grub screw. Socket lengths
 exclude heads; countersunk lengths include them. M6 stack nuts and screw ends
 sit below the motor plate on 5×5 6705 versions; the 5×3 fasteners are reversed
-with recessed upper nuts as described above. The direct output retains
-top-loading flange-nut pockets; both bearing sizes have enclosed output nuts.
+with recessed upper nuts as described above. Both bearing sizes have enclosed output nuts.
 
 Motor reference: SOYO SY42STH38-1684A, 42.3 mm square, 38 mm long, 31 mm mounting
 pitch, 22 mm boss and 5 mm shaft extending 24 mm. Boss height 2 mm is an estimate.
@@ -302,7 +356,10 @@ Bearing dimensions and race abutments are sourced from
 
 ## Assembly and rebuild
 
-For direct/6705, fasten the motor with flush countersunk screws. Assemble the rotor with its
+For a direct base plate, use the four M3 countersunk motor screws specified
+above for its size and depth.
+
+For a 6705 mount, fasten the motor with flush countersunk screws. Assemble the rotor with its
 captured nuts, then fit the bearing and shell halves. Slide the coupler onto
 the motor shaft, install spacers and M6 corner fasteners, then tighten the
 coupler grub screw through the open gap. Confirm free rotation without

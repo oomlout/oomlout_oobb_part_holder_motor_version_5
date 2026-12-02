@@ -1,0 +1,13 @@
+part,quantity,id,md5,md5_6_alpha,short_url,identity_source
+Front holder,1,oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/holder,,,,
+Rear clamp,1,oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/rear_clamp,,,,
+N20 gear motor,1,n20_pololu_reference,,,,https://www.pololu.com/category/60/micro-metal-gearmotors
+M1.6 × 4 countersunk,2,hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length,fe6de4fe6d41ccc9b628ee93e3642501,9xdyc,https://oom.lt/a/9xdyc,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length
+M3 × 35 countersunk,2,hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length,95f241ce827695fea13fb0b2d75fcb03,5umgx,https://oom.lt/a/5umgx,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length
+M3 nut,6,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+Lower bearing seat,1,oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_lower,,,,
+Bearing cap,1,oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/bearing_cap,,,,
+Spacer,4,oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/spacer,,,,
+Nut block,4,oobb_part_holder_motor_gear_n20_5_width_3_height_6d5_depth_bearing_6704_bearing_cassette_front_screw_clamp/nut_block,,,,
+6704 bearing,1,hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth,7edd1090264a248f9e6140547bebe5c5,4y780,https://oom.lt/a/4y780,https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth
+M3 × 25 countersunk,4,hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length,e3cd4677d5af0362a39b031e37813ee4,8vzgm,https://oom.lt/a/8vzgm,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length

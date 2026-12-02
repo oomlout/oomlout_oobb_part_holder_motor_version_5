@@ -36,6 +36,8 @@ def add(t, p, shape, typ='positive', **fields):
         q.pop(key, None)
     q.update(shape=shape, type=typ, zz='bottom')
     q.update(copy.deepcopy(fields))
+    if shape == 'oobb_plate':
+        q.setdefault('r', 5)  # Keep the original production plate corners.
     if 'screw' in shape or 'nut' in shape:
         q.setdefault('overhang', True)
     oobb.append_full(t, **q)

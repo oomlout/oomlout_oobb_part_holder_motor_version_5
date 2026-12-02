@@ -1,0 +1,7 @@
+part,quantity,id,md5,md5_6_alpha,short_url,identity_source
+Front holder,1,oobb_part_holder_motor_gear_n20_3_width_3_height_6_depth_through_plate_front_screw_clamp/holder,,,,
+Rear clamp,1,oobb_part_holder_motor_gear_n20_3_width_3_height_6_depth_through_plate_front_screw_clamp/rear_clamp,,,,
+N20 gear motor,1,n20_pololu_reference,,,,https://www.pololu.com/category/60/micro-metal-gearmotors
+M1.6 × 4 countersunk,2,hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length,fe6de4fe6d41ccc9b628ee93e3642501,9xdyc,https://oom.lt/a/9xdyc,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length
+M3 × 35 countersunk,2,hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length,95f241ce827695fea13fb0b2d75fcb03,5umgx,https://oom.lt/a/5umgx,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length
+M3 nut,2,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3

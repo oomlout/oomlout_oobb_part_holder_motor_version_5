@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="920" viewBox="0 0 1220 920" role="img" aria-labelledby="title desc">
+<title id="title">3×3 NEMA 17 vertical holder clearances</title>
+<desc id="desc">Dimensioned motor-face projection with vertical M6 paths at plus and minus 15 mm. Same-depth nut pocket overlays show 1.88 mm of overlap as clocked and 0.62 mm with facing flats. A thickness stack shows the 12 mm motor and edge bolt layout and the 22.5 mm model with face nuts.</desc>
+<defs>
+<clipPath id="clocked-clip"><polygon points="774.71,226.00 730.36,149.17 641.64,149.17 597.29,226.00 641.64,302.83 730.36,302.83"/></clipPath>
+<clipPath id="facing-clip"><polygon points="762.83,368.64 686.00,324.29 609.17,368.64 609.17,457.36 686.00,501.71 762.83,457.36"/></clipPath>
+<marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#49646a"/></marker>
+</defs>
+<style>
+text{fill:#19383b;font-family:"Segoe UI",Arial,sans-serif}
+.title{font-size:37px;font-weight:700}.section{font-size:22px;font-weight:700}.detail{font-size:17px;font-weight:600}.note{font-size:15px}.value{font-size:27px;font-weight:700;fill:#962e24}
+.m6{fill:#9be0df;fill-opacity:.78;stroke:#087c83;stroke-width:1.5}.m3{fill:#f7cd8d;fill-opacity:.83;stroke:#a76122;stroke-width:1.5}
+.motor{fill:#f8f6f0;stroke:#879695;stroke-width:1.35}.axis{stroke:#647b7e;stroke-width:1;stroke-dasharray:5 4}
+.dim{stroke:#49646a;stroke-width:1.2;marker-start:url(#arrow);marker-end:url(#arrow)}.overlap{fill:#bf503d;fill-opacity:.84}
+.rule{stroke:#c2cfcc;stroke-width:1}.edge{fill:#639aa2;fill-opacity:.14;stroke:#527e86;stroke-dasharray:5 4}
+</style>
+<rect width="1220" height="920" fill="#f8f6f0"/>
+<text x="38" y="58" class="title">3×3 NEMA 17 vertical holder</text>
+<text x="40" y="86" class="note">Shaft clearance, vertical M6 bolt axes and same-depth nut pocket overlap</text>
+<line x1="40" y1="103" x2="1180" y2="103" class="rule"/>
+<text x="40" y="134" class="section">Motor-face projection</text>
+<text x="524" y="125" class="section">M3 and M6 pockets at the same depth</text>
+<rect x="84" y="160" width="352" height="352" rx="40" fill="#eaf1ed" stroke="#88a4a1" stroke-width="1.4"/>
+<rect x="114" y="160" width="52" height="352" class="edge"/><rect x="354" y="160" width="52" height="352" class="edge"/>
+<line x1="140" x2="140" y1="157" y2="524" class="axis"/><line x1="380" x2="380" y1="157" y2="524" class="axis"/>
+<line x1="260" x2="260" y1="160" y2="524" class="axis"/><line x1="84" x2="436" y1="336" y2="336" class="axis"/>
+<circle cx="136" cy="460" r="28.8" class="motor"/>
+<circle cx="136" cy="212" r="28.8" class="motor"/>
+<circle cx="384" cy="460" r="28.8" class="motor"/>
+<circle cx="384" cy="212" r="28.8" class="motor"/>
+<circle cx="260" cy="336" r="80" fill="#f8f6f0" stroke="#42646a" stroke-width="1.6"/>
+<polygon class="m6" points="99.02,312.34 99.02,359.66 140.00,383.31 180.98,359.66 180.98,312.34 140.00,288.69"/>
+<polygon class="m6" points="236.34,496.98 283.66,496.98 307.31,456.00 283.66,415.02 236.34,415.02 212.69,456.00"/>
+<polygon class="m6" points="283.66,175.02 236.34,175.02 212.69,216.00 236.34,256.98 283.66,256.98 307.31,216.00"/>
+<polygon class="m6" points="420.98,359.66 420.98,312.34 380.00,288.69 339.02,312.34 339.02,359.66 380.00,383.31"/>
+<polygon class="m3" points="163.99,409.85 163.99,382.15 140.00,368.30 116.01,382.15 116.01,409.85 140.00,423.70"/>
+<polygon class="m3" points="227.70,456.00 213.85,432.01 186.15,432.01 172.30,456.00 186.15,479.99 213.85,479.99"/>
+<polygon class="m3" points="163.99,289.85 163.99,262.15 140.00,248.30 116.01,262.15 116.01,289.85 140.00,303.70"/>
+<polygon class="m3" points="347.70,456.00 333.85,432.01 306.15,432.01 292.30,456.00 306.15,479.99 333.85,479.99"/>
+<polygon class="m3" points="403.99,409.85 403.99,382.15 380.00,368.30 356.01,382.15 356.01,409.85 380.00,423.70"/>
+<polygon class="m3" points="227.70,216.00 213.85,192.01 186.15,192.01 172.30,216.00 186.15,239.99 213.85,239.99"/>
+<polygon class="m3" points="403.99,289.85 403.99,262.15 380.00,248.30 356.01,262.15 356.01,289.85 380.00,303.70"/>
+<polygon class="m3" points="347.70,216.00 333.85,192.01 306.15,192.01 292.30,216.00 306.15,239.99 333.85,239.99"/>
+<circle cx="260" cy="336" r="80" fill="none" stroke="#42646a" stroke-width="1.5"/>
+<text x="260" y="331" text-anchor="middle" class="section">Ø20 mm</text>
+<text x="260" y="353" text-anchor="middle" class="note">shaft through-bore</text>
+<line x1="140" x2="260" y1="533" y2="533" class="dim"/><line x1="260" x2="380" y1="533" y2="533" class="dim"/>
+<text x="200" y="557" text-anchor="middle" class="note">15 mm</text><text x="320" y="557" text-anchor="middle" class="note">15 mm</text>
+<text x="260" y="578" text-anchor="middle" class="note">Dashed bands mark the two vertical M6 bores</text>
+<text x="939" y="175" class="detail">M6 flat facing the shaft</text>
+<polygon class="m6" points="774.71,226.00 730.36,149.17 641.64,149.17 597.29,226.00 641.64,302.83 730.36,302.83"/><polygon class="m3" points="850.43,226.00 824.47,181.03 772.53,181.03 746.57,226.00 772.53,270.97 824.47,270.97"/>
+<polygon points="850.43,226.00 824.47,181.03 772.53,181.03 746.57,226.00 772.53,270.97 824.47,270.97" clip-path="url(#clocked-clip)" class="overlap"/>
+<line x1="686" x2="798.5" y1="226" y2="226" class="axis"/>
+<circle cx="686" cy="226" r="3" fill="#19383b"/><circle cx="798.5" cy="226" r="3" fill="#19383b"/>
+<text x="672" y="212" class="detail">M6</text><text x="784" y="212" class="detail">M3</text>
+<text x="963" y="224" class="value">1.88 mm</text>
+<text x="964" y="251" class="note">overlap on centreline</text>
+<line x1="686" x2="798.5" y1="311" y2="311" class="dim"/>
+<text x="755" y="328" text-anchor="middle" class="note">7.5 mm centres</text>
+<text x="939" y="362" class="detail">Both flats directly facing</text>
+<polygon class="m6" points="762.83,368.64 686.00,324.29 609.17,368.64 609.17,457.36 686.00,501.71 762.83,457.36"/><polygon class="m3" points="843.47,387.04 798.50,361.07 753.53,387.04 753.53,438.97 798.50,464.93 843.47,438.97"/>
+<polygon points="843.47,387.04 798.50,361.07 753.53,387.04 753.53,438.97 798.50,464.93 843.47,438.97" clip-path="url(#facing-clip)" class="overlap"/>
+<line x1="686" x2="798.5" y1="413" y2="413" class="axis"/>
+<circle cx="686" cy="413" r="3" fill="#19383b"/><circle cx="798.5" cy="413" r="3" fill="#19383b"/>
+<text x="672" y="399" class="detail">M6</text><text x="784" y="399" class="detail">M3</text>
+<text x="963" y="411" class="value">0.62 mm</text>
+<text x="964" y="438" class="note">overlap on centreline</text>
+<line x1="686" x2="798.5" y1="508" y2="508" class="dim"/>
+<text x="742.25" y="526" text-anchor="middle" class="note">7.5 mm centres</text>
+<text x="524" y="545" class="note">Best-case pocket spacing is 8.12 mm just to touch.</text>
+<text x="524" y="571" class="note">Nominal steel nuts also overlap by 0.25 mm with facing flats.</text>
+<line x1="40" y1="603" x2="1180" y2="603" class="rule"/>
+<text x="40" y="640" class="section">Thickness for the motor screws and top-through M6 bolts</text>
+<text x="56" y="683" class="note">Motor face · Z0</text><text x="495" y="683" text-anchor="end" class="note">Front face · Z12</text>
+<rect x="62" y="699" width="444" height="74" fill="#edf1ed" stroke="#88a4a1"/>
+<rect x="62" y="699" width="111" height="74" fill="#d7e1dd"/>
+<rect x="219.25" y="699" width="240.5" height="74" fill="#9be0df" stroke="#087c83"/>
+<text x="117.5" y="732" text-anchor="middle" class="detail">3.0 mm</text><text x="117.5" y="753" text-anchor="middle" class="note">motor seat</text>
+<text x="339.5" y="732" text-anchor="middle" class="detail">6.5 mm</text><text x="339.5" y="753" text-anchor="middle" class="note">edge bore diameter</text>
+<line x1="173" x2="219.25" y1="788" y2="788" class="dim"/><line x1="459.75" x2="506" y1="788" y2="788" class="dim"/>
+<text x="196.1" y="813" text-anchor="middle" class="note">1.25 mm</text><text x="482.9" y="813" text-anchor="middle" class="note">1.25 mm</text>
+<text x="62" y="846" class="note">M3 × 6 countersunk gives 3 mm nominal motor engagement.</text>
+<text x="594" y="685" class="section">11.9 mm calculated · 12 mm rounded</text>
+<text x="594" y="710" class="note">3.0 mm seat + 1.2 mm web + 6.5 mm bore + 1.2 mm wall</text>
+<text x="594" y="767" class="section">22.5 mm rear-loading variants</text>
+<text x="594" y="793" class="note">Rear pocket seats at Z2.95 for M3 or Z8.75 for M6</text>
+<text x="594" y="817" class="note">Top-through M6 bolt axes at X = ±15 mm and Z = 13 mm</text>
+<text x="594" y="841" class="note">Face and top-through bolts share the paths at X = ±15 mm.</text>
+<line x1="40" y1="873" x2="1180" y2="873" class="rule"/>
+<text x="40" y="899" class="note">Pocket outlines use the OOBB 3D-print clearances. Dimensions are nominal.</text>
+</svg>

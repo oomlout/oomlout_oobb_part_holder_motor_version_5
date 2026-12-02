@@ -1,0 +1,72 @@
+{
+  "hardware_nut_m3": {
+    "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+    "github_blob_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+    "short_code": "3vb5b",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_nut_m6": {
+    "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+    "github_blob_sha": "550f01a9b0284e035d455a4a9fddd35054b1b65c",
+    "short_code": "hcps",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_nut_m2_5": {
+    "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m2_5",
+    "github_blob_sha": "df3d35d59f634183e280813eecf65f57c0d200f3",
+    "short_code": "106zq",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth": {
+    "github": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth",
+    "github_blob_sha": "92a36f5483b2b2ec50736acf82b59547544d0bad",
+    "short_code": "37c41",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "mechanical_coupler_flange_name_5_mm_bore": {
+    "github": "https://github.com/oomlout/oomp_mechanical_version_5/tree/main/parts/mechanical_coupler_flange_name_5_mm_bore",
+    "github_blob_sha": "5f991babbecf0c5a7c99884bb068e0ed13064dcc",
+    "short_code": "eewz",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+    "github_blob_sha": "226376c41d099c418adfd71b145f9ed45a1bbdd6",
+    "short_code": "9z21w",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length",
+    "github_blob_sha": "d002b062be35ac9f853b9d2f1b144d097f54882d",
+    "short_code": "6u5zo",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_socket_cap_hex_head_black_m6_diameter_30_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m6_diameter_30_mm_length",
+    "github_blob_sha": "49d1b62670e44cf0fa9dd4bda21e48c7ccf98d7d",
+    "short_code": "5ah7t",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_socket_cap_hex_head_black_m6_diameter_35_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m6_diameter_35_mm_length",
+    "github_blob_sha": "6ca8f0c321d4b981590a3e388cf706dcfc80bc4b",
+    "short_code": "60lad",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length",
+    "github_blob_sha": "62dfbd8628639ac5bcca3d0522328fced564dee4",
+    "short_code": "2dt80",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  }
+}

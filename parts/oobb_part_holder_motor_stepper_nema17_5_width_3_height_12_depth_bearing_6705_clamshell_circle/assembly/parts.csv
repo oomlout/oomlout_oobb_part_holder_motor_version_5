@@ -1,0 +1,17 @@
+part,quantity,id,md5,md5_6_alpha,short_url,identity_source
+Motor plate,1,oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/holder,,,,
+Lower bearing shell,1,oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/bearing_housing,,,,
+Upper bearing shell,1,oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/bearing_cap,,,,
+12 mm spacer,4,oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/spacer,,,,
+Rotating hub,1,oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/hub,,,,
+Circular output lid,1,oobb_part_holder_motor_stepper_nema17_5_width_3_height_12_depth_bearing_6705_clamshell_circle/output,,,,
+NEMA17 motor,1,nema17_soyo_reference,,,,https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf
+6705 bearing,1,hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth,521c119ccfa5c0da0a540d9338b8690f,37c41,https://oom.lt/a/37c41,https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth
+5 mm flange coupler,1,mechanical_coupler_flange_name_5_mm_bore,0a4303abe8b1cbfe484a1eaddd555024,eewz,https://oom.lt/a/eewz,https://github.com/oomlout/oomp_mechanical_version_5/tree/main/parts/mechanical_coupler_flange_name_5_mm_bore
+M3 nut,8,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+M2.5 nut,2,hardware_nut_m2_5,19c4664ed35ff2e1ba65fe53ec1d037c,106zq,https://oom.lt/a/106zq,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m2_5
+M6 nut,4,hardware_nut_m6,0c5aa07f0758332d210758db9c5a2270,hcps,https://oom.lt/a/hcps,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6
+M3 × 10 countersunk,4,hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length,ff9e24a040b52a97221b37f042e67107,9z21w,https://oom.lt/a/9z21w,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length
+M3 × 5 socket,4,hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length,af3fd4c7f20a3754bcf6733679386399,6u5zo,https://oom.lt/a/6u5zo,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length
+M2.5 × 5 countersunk,2,hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length,3d1730be9a715596b25c270b55bb1d38,2dt80,https://oom.lt/a/2dt80,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length
+M6 × 30 socket,4,hardware_screw_socket_cap_hex_head_black_m6_diameter_30_mm_length,879aa9ed60d72e3b5e0156c8e9d3dc50,5ah7t,https://oom.lt/a/5ah7t,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m6_diameter_30_mm_length

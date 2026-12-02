@@ -1,0 +1,70 @@
+depth: 22.5
+depth_note: Finished thickness along the motor shaft in mm.
+family: assembly
+fit_note: Reference SOYO 42.3 x 42.3 x 38 mm, 24 mm shaft. Boss height 2 mm is an
+  estimate. Physical fits untested.
+geometry_note: Centred NEMA17 plate with M3 countersinks and OOBB face holes. Four
+  rear-loading M6 grid pockets. Two vertical M6 bores at X = ±15 mm clear the Ø20
+  mm shaft opening. Face and edge bolts on the same axis are alternate fastenings.
+geometry_reference: source_file/nema17_reference/
+grid_pitch_mm: 15
+height: 3
+motor_style: nema17
+motor_type: stepper
+nut_pocket_style: m6_nut_pocket
+oobb_details:
+  depth: 22.5
+  edge_bore_x_mm:
+  - -15
+  - 15
+  edge_bore_z_mm: 13
+  face_m6_centers_mm:
+  - - -15
+    - 0
+  - - 0
+    - -15
+  - - 0
+    - 15
+  - - 15
+    - 0
+  face_m6_pocket_depth_mm: 8.8
+  face_nut_size: m6
+  grid_pitch_mm: 15
+  height: 3
+  motor_body_mm: 42.3
+  motor_boss_diameter_mm: 22
+  motor_boss_height_mm: 2
+  motor_length_mm: 38
+  motor_pitch_mm: 31
+  motor_screw_length_mm: 6
+  motor_screw_seat_z_mm: 3
+  motor_style: nema17
+  motor_type: stepper
+  nut_pocket_style: m6_nut_pocket
+  oobb_name: holder_motor_stepper_nema17_assembly
+  orientation: vertical
+  shaft_diameter_mm: 5
+  shaft_extension_mm: 24
+  support: direct
+  variant: vertical_direct
+  width: 3
+oobb_name: holder_motor_stepper_nema17_assembly
+orientation: vertical
+support: direct
+taxonomy_1: oobb
+taxonomy_10: vertical_direct
+taxonomy_11: m6_nut_pocket
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: motor
+taxonomy_5: stepper
+taxonomy_6: nema17
+taxonomy_7: 3_width
+taxonomy_8: 3_height
+taxonomy_9: 22d5_depth
+variant: vertical_direct
+width: 3

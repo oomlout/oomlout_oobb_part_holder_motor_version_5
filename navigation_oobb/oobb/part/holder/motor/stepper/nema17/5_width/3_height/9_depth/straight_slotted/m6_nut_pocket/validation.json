@@ -1,0 +1,39 @@
+{
+  "id": "oobb_part_holder_motor_stepper_nema17_5_width_3_height_9_depth_straight_slotted_m6_nut_pocket",
+  "passed": true,
+  "watertight_print_solids": 1,
+  "print_bounds_mm": [
+    [
+      -37.0,
+      -21.99013364214136,
+      0.0
+    ],
+    [
+      37.0,
+      21.99013364214136,
+      9.0
+    ]
+  ],
+  "checked_grid_holes": 22,
+  "grid_counts": {
+    "holder": {
+      "motor_face:m6": {
+        "included": 4,
+        "excluded": 11
+      },
+      "motor_face:m3": {
+        "included": 18,
+        "excluded": 12
+      }
+    }
+  },
+  "intersection_volumes_mm3": {
+    "slot_travel": 0.0,
+    "motor": 0.0
+  },
+  "captured_nuts_checked": 4,
+  "flush_motor_countersinks": 4,
+  "nut_pockets_with_overhang": 4,
+  "external_output_joining_nuts": 0,
+  "physical_fit_tested": false
+}

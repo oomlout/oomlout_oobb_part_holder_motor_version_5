@@ -1,0 +1,23 @@
+{
+  "hardware_nut_m3": {
+    "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+    "github_blob_sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+    "short_code": "3vb5b",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_philips_black_m1_6_diameter_4_mm_length",
+    "github_blob_sha": "7571507d0e120c643d05abdcb77cd44d02fe4e37",
+    "short_code": "9xdyc",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length": {
+    "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length",
+    "github_blob_sha": "f273e057d8cba6494ba9131ef0df9d5ca6df122e",
+    "short_code": "5umgx",
+    "short_verified": true,
+    "checked_on": "2026-12-02"
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "holder": {
+      "key": "holder",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/holder",
+      "name": "Main holder",
+      "quantity": 1
+    },
+    "retainer": {
+      "key": "retainer",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/bearing_retainer",
+      "name": "Bearing retainer",
+      "quantity": 1
+    },
+    "rotor": {
+      "key": "rotor",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/female_rotor",
+      "name": "Female rotor",
+      "quantity": 1
+    },
+    "lid": {
+      "key": "lid",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/output_lid",
+      "name": "Output lid",
+      "quantity": 1
+    },
+    "shell": {
+      "key": "shell",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/clamshell",
+      "name": "Clamshell",
+      "quantity": 1
+    },
+    "clamp": {
+      "key": "clamp",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/clamp_pair",
+      "name": "Servo nut bar",
+      "quantity": 2
+    },
+    "spacer": {
+      "key": "spacer",
+      "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/spacer_pair",
+      "name": "1 mm spacer",
+      "quantity": 2
+    },
+    "motor": {
+      "key": "motor",
+      "id": "servo_mg996r_reference",
+      "name": "Standard servo",
+      "quantity": 1,
+      "identity_source": "https://towerpro.com.tw/product/mg996r/"
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "name": "6704 bearing",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "md5": "7edd1090264a248f9e6140547bebe5c5",
+      "md5_6_alpha": "4y780",
+      "short_url": "https://oom.lt/a/4y780"
+    },
+    "horn_screw": {
+      "key": "horn_screw",
+      "id": "servo_supplied_horn_screw",
+      "name": "Servo horn screw",
+      "quantity": 1,
+      "identity_source": "https://towerpro.com.tw/product/mg996r/"
+    },
+    "nut": {
+      "key": "nut",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 26,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b"
+    },
+    "output_screw": {
+      "key": "output_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "name": "M3 \u00d7 10 countersunk",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "md5": "ff9e24a040b52a97221b37f042e67107",
+      "md5_6_alpha": "9z21w",
+      "short_url": "https://oom.lt/a/9z21w"
+    },
+    "mount_screw": {
+      "key": "mount_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+      "name": "M3 \u00d7 30 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+      "md5": "d3fd7c6aadb18239bdc2abcc857aa1af",
+      "md5_6_alpha": "89rwc",
+      "short_url": "https://oom.lt/a/89rwc"
+    },
+    "cover_screw": {
+      "key": "cover_screw",
+      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+      "name": "M3 \u00d7 25 socket",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+      "md5": "4eda3c10af8ed62f6ff6ae92e8c3f41e",
+      "md5_6_alpha": "32rek",
+      "short_url": "https://oom.lt/a/32rek"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/3dpr.stl": "de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/working.yaml": "c5407ff684a21275475272ffa2119ec23dd4a1cbe613bf5cdf9eff12548747fa",
+    "working_servo_standard_book.py": "344dca8c4437e73ec88c1b1f66cbbb50f5422dd7d26253b1861ecda15bf396e5",
+    "servo_v2.py": "a5a872c59e3ae13e4ba8a7110d6c459443f5b9180a960eaea8776ee207d2523f",
+    "servo_shared.py": "6d03715b3128fee19c74cb2ed2692e7db7be053885327638a7bf733e59c4b6f0",
+    "working_tt_book.py": "a361f6fd77192e5c136583b129893ca508f03d38cbabbd3611e2161764d7ca5f",
+    "working_nema17_6705_books.py": "176f24b6c9474ade04b62fe891e46bc855953cb48dfa254a643adfc4f5132780",
+    "SERVO_V2.md": "e14800f63b1a0a7345a3e216ca6be7d54b364c07488b08152fe2645c0d803f4f",
+    "source_file/servo_assembly_oomp_checks.json": "ce4eb80e3d2b89b6aa1862f14dba6a56546c9fa9ba8aebbf8d855da5d6f0b618",
+    "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_holder.stl": "8b2bcacc3ff72cb78fe87beb69337ce91f58acb0a62fd539522de085d728c425",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_bearing_retainer.stl": "59383e58a0ed4affc303c2358163886ea2f8945207bf3eef567e41dbf0312680",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_female_rotor.stl": "d055b9bbf010b8a33b28e3d476688fa9b021c206eb7259d9b322499dd7bef027",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_output_lid.stl": "674f29a5db5a69e6ef127bafaa5394310dbc9805ba5f2979b12fbbe060ef0b5d",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_clamshell.stl": "c718ab356b2aada95b3fe6204d2152c401dff45d468b587b709349d7b2221f52",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_clamp_left.stl": "ef097ad803b0f15243000c05057b624d37d52c11afade958acd9efce84ec6698",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_clamp_right.stl": "185b1adff007a1844db658cfac3989e9e87f02144446b1311b14ca8b003cf5a2",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_spacer_left.stl": "35c4543947b2875338a9674a56561ccaca87bb25e17513310c05e21610c71998",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/installed_spacer_right.stl": "8dcf4ce7c4a6d5c3b3293e13bf4c2996c346705f157f4032d2a11876a30983c3",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_servo_mg996r.stl": "9d78bf90eb39047b753a6265088f08d1e22c810b6a136a698793c98434ece0f8",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_bearing.stl": "665436a68f01d658f3b416568d120db333d04954377140bd6ef2fc73468cac45",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_retention_mg996r.stl": "9b67d078f8f743923088ae4516167b034e55d82ada6c6f04e0c301c1b2c169a3",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_cover_nuts.stl": "8b98a808b2201252c4adfabf114f75fef2c4523066835ce0395b37215a486b03",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_top_grid_nuts.stl": "a540a41eaba04b5a8b445b03983c4be30083bae22a3516f831ca78f69995e247",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_output_nuts.stl": "d2abc2f9f4d225172ddfe93d77462e2dd19fb5db241ac85c319af0a56cf9f8b9",
+    "parts/oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/reference_servo_nuts.stl": "daa591509293fea034a131ae4074d5a04f2c90f6c0c857d031e7c72f8f9d9006",
+    "components/motor_book/render.py": "a56a374b252c98b93675b31b6418e4afde90ed63e19ba023063bae50df8c2a5b",
+    "components/motor_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/motor_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/motor_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/motor_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/motor_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/motor_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
+    "components/motor_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "holder",
+    "retainer",
+    "rotor",
+    "lid",
+    "shell",
+    "clamp",
+    "spacer"
+  ],
+  "configuration_title": "Standard servo holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Load the bearing plate nuts",
+      "action": "Load the four cover nuts and twelve grid nuts into the bearing retainer.",
+      "loose_parts": {
+        "retainer": 1,
+        "nut": 16
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Assemble the rotor",
+      "action": "Load the four output nuts and two connector nuts; join the rotor and lid with two M3 \u00d7 10 countersunk screws.",
+      "loose_parts": {
+        "rotor": 1,
+        "lid": 1,
+        "nut": 6,
+        "output_screw": 2
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Seat the bearing",
+      "action": "Fit the 6704 bearing and lower holder to the assembled rotor and retainer.",
+      "loose_parts": {
+        "bearing": 1,
+        "holder": 1
+      }
+    },
+    {
+      "key": "step_04",
+      "title": "Fit the servo and nut bars",
+      "action": "Fit the servo, two 1 mm spacers and two nut bars with four M3 nuts.",
+      "loose_parts": {
+        "motor": 1,
+        "spacer": 2,
+        "clamp": 2,
+        "nut": 4
+      }
+    },
+    {
+      "key": "step_05",
+      "title": "Secure the servo",
+      "action": "Fit the four M3 \u00d7 30 countersunk servo screws and the servo-supplied horn screw; check the socket engagement.",
+      "loose_parts": {
+        "mount_screw": 4,
+        "horn_screw": 1
+      }
+    },
+    {
+      "key": "step_06",
+      "title": "Close the clamshell",
+      "action": "Route the cable and fit the clamshell with four M3 \u00d7 25 socket screws. Check free rotation.",
+      "loose_parts": {
+        "shell": 1,
+        "cover_screw": 4
+      }
+    }
+  ],
+  "physical_item_count": 48,
+  "source_sha256": "de57f606869a728bcbe864d776cbdd08f5807a55b020d593dfa0327878bd602c",
+  "book": {
+    "cover_title": "Standard servo holder",
+    "cover_subtitle": "5 \u00d7 3 OOBB / 6704 bearing",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_motor_version_5",
+    "project_name": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2",
+    "details_title": "Print and assembly",
+    "details": [
+      "Print all nine pieces; the default kit uses 1 mm servo ear spacers.",
+      "Select a female rotor for the servo spline and spacer thickness. The illustration uses MG996R.",
+      "Use the horn screw supplied with the servo; verify its size and avoid bottoming. The servo lead is omitted from the illustration.",
+      "The upper plate has twelve optional captive M3 grid nuts as illustrated.",
+      "Physical fit, clamp force and load capacity are untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Servo and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "holder",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/holder",
+        "name": "Main holder",
+        "quantity": 1
+      },
+      {
+        "key": "retainer",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/bearing_retainer",
+        "name": "Bearing retainer",
+        "quantity": 1
+      },
+      {
+        "key": "rotor",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/female_rotor",
+        "name": "Female rotor",
+        "quantity": 1
+      },
+      {
+        "key": "lid",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/output_lid",
+        "name": "Output lid",
+        "quantity": 1
+      },
+      {
+        "key": "shell",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/clamshell",
+        "name": "Clamshell",
+        "quantity": 1
+      },
+      {
+        "key": "clamp",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/clamp_pair",
+        "name": "Servo nut bar",
+        "quantity": 2
+      },
+      {
+        "key": "spacer",
+        "id": "oobb_part_holder_motor_servo_standard_5_width_3_height_15_depth_bearing_6704_version2/spacer_pair",
+        "name": "1 mm spacer",
+        "quantity": 2
+      }
+    ],
+    "hardware": [
+      {
+        "key": "motor",
+        "id": "servo_mg996r_reference",
+        "name": "Standard servo",
+        "quantity": 1,
+        "identity_source": "https://towerpro.com.tw/product/mg996r/"
+      },
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "name": "6704 bearing",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "md5": "7edd1090264a248f9e6140547bebe5c5",
+        "md5_6_alpha": "4y780",
+        "short_url": "https://oom.lt/a/4y780"
+      },
+      {
+        "key": "horn_screw",
+        "id": "servo_supplied_horn_screw",
+        "name": "Servo horn screw",
+        "quantity": 1,
+        "identity_source": "https://towerpro.com.tw/product/mg996r/"
+      },
+      {
+        "key": "nut",
+        "id": "hardware_nut_m3",
+        "name": "M3 nut",
+        "quantity": 26,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b"
+      },
+      {
+        "key": "output_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "name": "M3 \u00d7 10 countersunk",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "md5": "ff9e24a040b52a97221b37f042e67107",
+        "md5_6_alpha": "9z21w",
+        "short_url": "https://oom.lt/a/9z21w"
+      },
+      {
+        "key": "mount_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+        "name": "M3 \u00d7 30 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_30_mm_length",
+        "md5": "d3fd7c6aadb18239bdc2abcc857aa1af",
+        "md5_6_alpha": "89rwc",
+        "short_url": "https://oom.lt/a/89rwc"
+      },
+      {
+        "key": "cover_screw",
+        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+        "name": "M3 \u00d7 25 socket",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+        "md5": "4eda3c10af8ed62f6ff6ae92e8c3f41e",
+        "md5_6_alpha": "32rek",
+        "short_url": "https://oom.lt/a/32rek"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "instructions",
+      "group": 1
+    },
+    {
+      "kind": "summary",
+      "number": 7
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 9
+}

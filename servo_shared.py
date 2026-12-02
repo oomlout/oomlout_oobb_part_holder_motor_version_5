@@ -32,6 +32,8 @@ def add(thing, base, shape, typ="positive", **fields):
     p3["type"] = typ
     p3["shape"] = shape
     p3.update(copy.deepcopy(fields))
+    if shape == "oobb_plate":
+        p3.setdefault("r", 5)  # Keep the original standard and micro servo plate corners.
     if "nut" in shape or "screw" in shape:
         p3["overhang"] = True
     oobb.append_full(thing, **p3)

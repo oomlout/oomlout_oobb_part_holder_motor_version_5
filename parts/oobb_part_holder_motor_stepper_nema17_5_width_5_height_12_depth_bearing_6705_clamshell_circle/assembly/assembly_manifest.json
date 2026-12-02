@@ -1,0 +1,473 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "holder": {
+      "key": "holder",
+      "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/holder",
+      "name": "Motor plate",
+      "quantity": 1
+    },
+    "housing": {
+      "key": "housing",
+      "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/bearing_housing",
+      "name": "Lower bearing shell",
+      "quantity": 1
+    },
+    "cap": {
+      "key": "cap",
+      "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/bearing_cap",
+      "name": "Upper bearing shell",
+      "quantity": 1
+    },
+    "spacer": {
+      "key": "spacer",
+      "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/spacer",
+      "name": "12 mm spacer",
+      "quantity": 4
+    },
+    "hub": {
+      "key": "hub",
+      "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/hub",
+      "name": "Rotating hub",
+      "quantity": 1
+    },
+    "output": {
+      "key": "output",
+      "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/output",
+      "name": "Circular output lid",
+      "quantity": 1
+    },
+    "motor": {
+      "key": "motor",
+      "id": "nema17_soyo_reference",
+      "name": "NEMA17 motor",
+      "quantity": 1,
+      "identity_source": "https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf"
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth",
+      "name": "6705 bearing",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth",
+      "md5": "521c119ccfa5c0da0a540d9338b8690f",
+      "md5_6_alpha": "37c41",
+      "short_url": "https://oom.lt/a/37c41"
+    },
+    "coupler": {
+      "key": "coupler",
+      "id": "mechanical_coupler_flange_name_5_mm_bore",
+      "name": "5 mm flange coupler",
+      "quantity": 1,
+      "identity_source": "https://github.com/oomlout/oomp_mechanical_version_5/tree/main/parts/mechanical_coupler_flange_name_5_mm_bore",
+      "md5": "0a4303abe8b1cbfe484a1eaddd555024",
+      "md5_6_alpha": "eewz",
+      "short_url": "https://oom.lt/a/eewz"
+    },
+    "nut_m3": {
+      "key": "nut_m3",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 8,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b"
+    },
+    "nut_m25": {
+      "key": "nut_m25",
+      "id": "hardware_nut_m2_5",
+      "name": "M2.5 nut",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m2_5",
+      "md5": "19c4664ed35ff2e1ba65fe53ec1d037c",
+      "md5_6_alpha": "106zq",
+      "short_url": "https://oom.lt/a/106zq"
+    },
+    "nut_m6": {
+      "key": "nut_m6",
+      "id": "hardware_nut_m6",
+      "name": "M6 nut",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+      "md5": "0c5aa07f0758332d210758db9c5a2270",
+      "md5_6_alpha": "hcps",
+      "short_url": "https://oom.lt/a/hcps"
+    },
+    "motor_screw": {
+      "key": "motor_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "name": "M3 \u00d7 10 countersunk",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+      "md5": "ff9e24a040b52a97221b37f042e67107",
+      "md5_6_alpha": "9z21w",
+      "short_url": "https://oom.lt/a/9z21w"
+    },
+    "flange_screw": {
+      "key": "flange_screw",
+      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length",
+      "name": "M3 \u00d7 5 socket",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length",
+      "md5": "af3fd4c7f20a3754bcf6733679386399",
+      "md5_6_alpha": "6u5zo",
+      "short_url": "https://oom.lt/a/6u5zo"
+    },
+    "lid_screw": {
+      "key": "lid_screw",
+      "id": "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length",
+      "name": "M2.5 \u00d7 5 countersunk",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length",
+      "md5": "3d1730be9a715596b25c270b55bb1d38",
+      "md5_6_alpha": "2dt80",
+      "short_url": "https://oom.lt/a/2dt80"
+    },
+    "stack_screw": {
+      "key": "stack_screw",
+      "id": "hardware_screw_socket_cap_hex_head_black_m6_diameter_35_mm_length",
+      "name": "M6 \u00d7 35 socket",
+      "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m6_diameter_35_mm_length",
+      "md5": "9a31c5bfeb43c9cd2f6827bd1cfa6ab5",
+      "md5_6_alpha": "60lad",
+      "short_url": "https://oom.lt/a/60lad"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/3dpr.stl": "fe846ee7a7d18a3ac3f5317e16e65d13f51b3c2a400ece1f859e854cb14b57d0",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/thing.yaml": "656c3f32b12d5d82fc1b03965240891920cc37e7523c325c5e85303da6e8e6d5",
+    "working_nema17_6705_books.py": "176f24b6c9474ade04b62fe891e46bc855953cb48dfa254a643adfc4f5132780",
+    "working_scad.py": "0185d6ce5955254f48794e8bf67726d6f12c7404942ebb94e0f2422371413626",
+    "NEMA17.md": "fbe51eb7c8fddc06220a851420685f295312bed1c36f9386a513bf2a26313f5c",
+    "source_file/nema17_6705_oomp_checks.json": "933538a72f4624e13dbdcb70599f35446b138dbeb108a70618e53b261f8d057d",
+    "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/holder.stl": "993a169ec56c02357bd591b99925f9e5cccd33be831fb889afb92e8b166c6509",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/bearing_housing.stl": "b7687679515a37e3284100e923240a8976377767cab52d0304df54ebbcbde4ac",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/bearing_cap.stl": "7eab286e89b9f68dcd9d4dc396293471e55ea8eade61410a595b3f563658f0ce",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/hub.stl": "4d044aa6272de8dcc03d2820639ca25700dfd0ee804334e10a88becc12bf2dad",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/output.stl": "4388ce54d390b6acbe6a32a1841c8a55698c56fe3c60af2a6cc20a920050048a",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/spacer.stl": "50ee0b7971d02375f2a0a0722ee38d729ed31f06a5b0f10c91e369e073e114b8",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/reference_motor.stl": "ecfa7d87cc45da55900b5c223de291bd49f821f56c65c9964984c2804cbe960f",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/reference_bearing.stl": "966218ef54bfb5561453b6073450c770af50c5db123781441f1b8a1fa0e8a8f6",
+    "parts/oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/reference_coupler.stl": "c17fa78dc2021d8e074ab2b0fd4a47eeefa60ae44f5e317fd0deed667977deb9",
+    "working_tt_book.py": "a361f6fd77192e5c136583b129893ca508f03d38cbabbd3611e2161764d7ca5f",
+    "working_3mf.py": "7c927d16c7cf3efdc69847bdebc2112db180ea3ae5334bac9d1656f166cccd91",
+    "scad_help.py": "282228112c24f12903aa187602bb3f65ecc11d48b098591b7a321b3b1fbc9a4a",
+    "components/motor_book/render.py": "a56a374b252c98b93675b31b6418e4afde90ed63e19ba023063bae50df8c2a5b",
+    "components/motor_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/motor_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/motor_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/motor_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/motor_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/motor_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
+    "components/motor_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "holder",
+    "housing",
+    "cap",
+    "spacer",
+    "hub",
+    "output"
+  ],
+  "configuration_title": "NEMA17 6705 circular holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Fasten the motor plate",
+      "action": "Attach the plate to the NEMA17 motor with four M3 \u00d7 10 countersunk screws.",
+      "loose_parts": {
+        "holder": 1,
+        "motor": 1,
+        "motor_screw": 4
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Prepare the bearing shell",
+      "action": "Place the four printed spacers, the lower shell and the four M6 stack nuts.",
+      "loose_parts": {
+        "spacer": 4,
+        "housing": 1,
+        "nut_m6": 4
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Seat the bearing",
+      "action": "Set the 6705 bearing into the lower shell and fit the upper shell.",
+      "loose_parts": {
+        "bearing": 1,
+        "cap": 1
+      }
+    },
+    {
+      "key": "step_04",
+      "title": "Prepare the rotating hub",
+      "action": "Load the M3 output and flange nuts and the two M2.5 lid nuts; place the hub and 5 mm flange coupler.",
+      "loose_parts": {
+        "hub": 1,
+        "coupler": 1,
+        "nut_m3": 8,
+        "nut_m25": 2
+      }
+    },
+    {
+      "key": "step_05",
+      "title": "Close the output",
+      "action": "Fit the circular output lid, two M2.5 \u00d7 5 countersunk lid screws and four M3 \u00d7 5 flange screws.",
+      "loose_parts": {
+        "output": 1,
+        "lid_screw": 2,
+        "flange_screw": 4
+      }
+    },
+    {
+      "key": "step_06",
+      "title": "Close the stack",
+      "action": "Install four M6 stack screws; tighten the coupler grub screw through the gap and check free rotation.",
+      "loose_parts": {
+        "stack_screw": 4
+      }
+    }
+  ],
+  "physical_item_count": 40,
+  "source_sha256": "fe846ee7a7d18a3ac3f5317e16e65d13f51b3c2a400ece1f859e854cb14b57d0",
+  "book": {
+    "cover_title": "NEMA17 6705 circular holder",
+    "cover_subtitle": "5 \u00d7 5 OOBB / 6705 bearing",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_motor_version_5",
+    "project_name": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle",
+    "details_title": "Print and assembly",
+    "details": [
+      "Print the nine pieces in their supplied orientations.",
+      "The 6705 bearing is 25 \u00d7 32 \u00d7 4 mm; the flange coupler has a 5 mm bore.",
+      "Use M6 \u00d7 35 screws from above with nuts below the motor plate.",
+      "The coupler set screw is supplied with the coupler; check its position and access against the actual hardware.",
+      "Physical fit, strength and load capacity are untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Motor and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "holder",
+        "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/holder",
+        "name": "Motor plate",
+        "quantity": 1
+      },
+      {
+        "key": "housing",
+        "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/bearing_housing",
+        "name": "Lower bearing shell",
+        "quantity": 1
+      },
+      {
+        "key": "cap",
+        "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/bearing_cap",
+        "name": "Upper bearing shell",
+        "quantity": 1
+      },
+      {
+        "key": "spacer",
+        "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/spacer",
+        "name": "12 mm spacer",
+        "quantity": 4
+      },
+      {
+        "key": "hub",
+        "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/hub",
+        "name": "Rotating hub",
+        "quantity": 1
+      },
+      {
+        "key": "output",
+        "id": "oobb_part_holder_motor_stepper_nema17_5_width_5_height_12_depth_bearing_6705_clamshell_circle/output",
+        "name": "Circular output lid",
+        "quantity": 1
+      }
+    ],
+    "hardware": [
+      {
+        "key": "motor",
+        "id": "nema17_soyo_reference",
+        "name": "NEMA17 motor",
+        "quantity": 1,
+        "identity_source": "https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf"
+      },
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth",
+        "name": "6705 bearing",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth",
+        "md5": "521c119ccfa5c0da0a540d9338b8690f",
+        "md5_6_alpha": "37c41",
+        "short_url": "https://oom.lt/a/37c41"
+      },
+      {
+        "key": "coupler",
+        "id": "mechanical_coupler_flange_name_5_mm_bore",
+        "name": "5 mm flange coupler",
+        "quantity": 1,
+        "identity_source": "https://github.com/oomlout/oomp_mechanical_version_5/tree/main/parts/mechanical_coupler_flange_name_5_mm_bore",
+        "md5": "0a4303abe8b1cbfe484a1eaddd555024",
+        "md5_6_alpha": "eewz",
+        "short_url": "https://oom.lt/a/eewz"
+      },
+      {
+        "key": "nut_m3",
+        "id": "hardware_nut_m3",
+        "name": "M3 nut",
+        "quantity": 8,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b"
+      },
+      {
+        "key": "nut_m25",
+        "id": "hardware_nut_m2_5",
+        "name": "M2.5 nut",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m2_5",
+        "md5": "19c4664ed35ff2e1ba65fe53ec1d037c",
+        "md5_6_alpha": "106zq",
+        "short_url": "https://oom.lt/a/106zq"
+      },
+      {
+        "key": "nut_m6",
+        "id": "hardware_nut_m6",
+        "name": "M6 nut",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+        "md5": "0c5aa07f0758332d210758db9c5a2270",
+        "md5_6_alpha": "hcps",
+        "short_url": "https://oom.lt/a/hcps"
+      },
+      {
+        "key": "motor_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "name": "M3 \u00d7 10 countersunk",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "md5": "ff9e24a040b52a97221b37f042e67107",
+        "md5_6_alpha": "9z21w",
+        "short_url": "https://oom.lt/a/9z21w"
+      },
+      {
+        "key": "flange_screw",
+        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length",
+        "name": "M3 \u00d7 5 socket",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_5_mm_length",
+        "md5": "af3fd4c7f20a3754bcf6733679386399",
+        "md5_6_alpha": "6u5zo",
+        "short_url": "https://oom.lt/a/6u5zo"
+      },
+      {
+        "key": "lid_screw",
+        "id": "hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length",
+        "name": "M2.5 \u00d7 5 countersunk",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_pozidriv_bright_zinc_plated_m2_5_diameter_5_mm_length",
+        "md5": "3d1730be9a715596b25c270b55bb1d38",
+        "md5_6_alpha": "2dt80",
+        "short_url": "https://oom.lt/a/2dt80"
+      },
+      {
+        "key": "stack_screw",
+        "id": "hardware_screw_socket_cap_hex_head_black_m6_diameter_35_mm_length",
+        "name": "M6 \u00d7 35 socket",
+        "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m6_diameter_35_mm_length",
+        "md5": "9a31c5bfeb43c9cd2f6827bd1cfa6ab5",
+        "md5_6_alpha": "60lad",
+        "short_url": "https://oom.lt/a/60lad"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "instructions",
+      "group": 1
+    },
+    {
+      "kind": "summary",
+      "number": 7
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 9
+}
